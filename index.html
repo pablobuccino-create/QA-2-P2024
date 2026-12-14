@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Química Analítica II</title>
+<meta name="description" content="Página del curso anual Química Analítica II del Tecnólogo Químico, Plan 2024, Sede LATU: cronograma, contenidos, módulos prácticos de análisis instrumental, régimen de evaluación, calculadora de nota final, trabajos especiales y bibliografía.">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'},options:{skipHtmlTags:['script','noscript','style','textarea','pre']},startup:{typeset:false}}</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, para estudiantes: claro, ordenado, de laboratorio
+   IDEA la hoja de ruta del año pegada en la puerta del laboratorio, con el viraje rosa de la fenolftaleína
+   PICTURE el año en una banda de 32 semanas con fechas de marzo a octubre, cada semana una celda coloreada por tipo de instancia
+   COLOUR blanco, tinta casi negra, rosa fenolftaleína para las evaluaciones, cobalto para revisiones, verde azulado para el trabajo especial
+   TYPE Archivo 800 títulos + Inter texto
+   LAYOUT título arriba, banda del año a todo el ancho debajo, navegación; en el teléfono la banda pasa a 2 filas */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121318);--ink:light-dark(#15161c,#eceef3);--mute:light-dark(#5b5e6b,#a3a7b5);--line:light-dark(#e3e4ea,#2b2d36);--pink:light-dark(#c2185b,#ff6fa5);--pinkbg:light-dark(#fde7f0,#3a1726);--cob:light-dark(#1f4fd1,#7d9bff);--cobbg:light-dark(#e6ecff,#18213f);--tea:light-dark(#0f766e,#4fd1c5);--teabg:light-dark(#e0f4f1,#10302d);--lab:light-dark(#f3f4f7,#1c1e25);--lab2:light-dark(#dfe2ea,#2a2d38);--c-e:light-dark(#d4ecc9,#2c4a25);--c-ind:light-dark(#e0703a,#c95f2c);--c-gru:light-dark(#2f6fc2,#4d86d6);--c-rec:light-dark(#f6d55c,#d9b93c);--c-rp:light-dark(#2e8b3e,#3fa152);--c-te:light-dark(#5a6b82,#71839c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:12px}h3{font-size:19px;margin:22px 0 8px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:17px;max-width:none;color:var(--ink);text-align:justify;hyphens:auto;-webkit-hyphens:auto}.pn p:not(.note){text-align:justify;hyphens:auto;-webkit-hyphens:auto}.foot p{max-width:none}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600;font-size:14px;color:var(--mute)}
+.rc td{color:var(--mute);background:var(--lab)}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);text-align:left;flex:none;max-width:45%}.stack td:empty{display:none}}
+</style>
+<style>:root{--m-cm3:light-dark(#6f8fe0,#4a68b8);--m-cm2:light-dark(#19a597,#127e73);--m-an:light-dark(#d81b60,#e0558a);--m-cm1:light-dark(#a3a52f,#8a8c25);--m-an2:light-dark(#a3a52f,#8a8c25)}
+.dkcard{display:flex;gap:18px;align-items:center;border:2px solid var(--ink);border-radius:12px;padding:18px 22px;margin-top:18px;background:var(--bg);flex-wrap:wrap}
+.dkcard h3{margin:0;font-family:Archivo,sans-serif;font-weight:800;font-size:22px}.dkcard p{margin:4px 0 0;color:var(--mute);font-size:15px}.dkcard div{flex:1 1 280px;min-width:0}
+.dkcard[class*=" k"]{border-left-width:10px;background:var(--kbg);border-color:var(--kc)}.dkcard[class*=" k"] h3{color:var(--kt)}.dkcard[class*=" k"] .dkbtn,.dkcard[class*=" k"] a.dkbtn{background:var(--kc);color:light-dark(#fff,#1b1a1f)}
+.dkcard.kq{--kc:light-dark(#b0527a,#e08bb0);--kt:light-dark(#8e3a60,#f0b4cd);--kbg:var(--pinkbg)}
+.dkcard.kg{--kc:light-dark(#6a4aa8,#c4aef0);--kt:light-dark(#5a3f95,#cdb8f0);--kbg:light-dark(#efe9fa,#2d2748)}
+.dkcard.k1{--kc:light-dark(#c4553f,#f0a58f);--kt:light-dark(#a0452f,#f0b49f);--kbg:light-dark(#fdeedd,#3d2b20)}
+.dkcard.k2{--kc:light-dark(#2f7f9a,#7cc4dc);--kt:light-dark(#2f6a8a,#9fd0e6);--kbg:light-dark(#e4f1fa,#26384d)}
+.dkcard.k4{--kc:light-dark(#2f7a52,#8fd4ac);--kt:light-dark(#276544,#a9dfc0);--kbg:light-dark(#e3f3e8,#24382c)}
+.dkcard.k3{--kc:light-dark(#8a6a12,#e6cc78);--kt:light-dark(#6f5812,#e6d28f);--kbg:light-dark(#f8f1d6,#3a3520)}
+.dkbtn{font:600 15px Inter,sans-serif;background:var(--pink);color:#fff;border:0;border-radius:8px;padding:11px 20px;cursor:pointer}.dkbtn:hover{filter:brightness(1.1)}.dkbtn:focus-visible,.dkc button:focus-visible{outline:3px solid var(--cob);outline-offset:2px}
+.dk{position:fixed;inset:0;z-index:1000;background:#0b0c10;display:flex;flex-direction:column;color:var(--ink)}.dk[hidden]{display:none}
+.dkw{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:0}
+.dks{container-type:inline-size;width:min(100vw,calc((100vh - 52px)*16/9));aspect-ratio:16/9;background:var(--bg);position:relative;overflow:hidden;font-family:Inter,sans-serif;font-size:2.2cqw;line-height:1.35}
+.sl{position:absolute;inset:0;display:flex;flex-direction:column;padding:3.2cqw 4.5cqw 2.6cqw}
+.sk{font:600 1.35cqw Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--pink);min-height:1.7cqw}
+.st{font:800 3.4cqw/1.1 Archivo,sans-serif;margin:.4cqw 0 1.6cqw;text-wrap:balance;border-bottom:.25cqw solid var(--pink);padding-bottom:1cqw}
+.sb{flex:1;min-height:0;overflow:hidden;position:relative}
+.sf{display:flex;justify-content:space-between;font-size:1.2cqw;color:var(--mute);padding-top:.8cqw}
+.sl.cv .sk,.sl.cv .st,.sl.cv .sf{display:none}.sl.cv{padding:0}.sl.cv .sb{overflow:hidden}
+.sb p{margin:0 0 .8cqw}.sb b{font-weight:600}
+.cover{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 6cqw;background:linear-gradient(120deg,var(--bg) 55%,var(--pinkbg))}
+.cover h1{font:800 5.4cqw/1.05 Archivo,sans-serif;margin:.5cqw 0 1.4cqw}.cover em{font-style:normal;color:var(--pink)}.ck{font:600 1.5cqw Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}.cs{font:700 2.8cqw Archivo;margin:0 0 2cqw}.cl{font-size:1.8cqw;color:var(--mute);margin:.3cqw 0}.cdeco{width:28cqw;flex:none}
+.agenda{margin:0;padding-left:3cqw;columns:2;column-gap:4cqw;font-size:2cqw;line-height:1.3}.agenda li{padding:.5cqw 0;break-inside:avoid}.agenda li::marker{color:var(--pink);font-weight:700}
+.cols{display:grid;gap:3cqw}.cols.c2{grid-template-columns:1fr 1fr}.cols.c21{grid-template-columns:1.6fr 1fr}.cols.c3{grid-template-columns:repeat(3,1fr)}.cols.top{align-content:start;border-bottom:0}.cols>*{min-width:0}
+.dks .lead{font-size:2.3cqw;margin:0 0 1.2cqw;max-width:none}.dks .lead.sm{font-size:2cqw}.dks .lead.nj{hyphens:none;-webkit-hyphens:none;text-align:left}
+.ul{margin:0;padding-left:2.2cqw;list-style:none}.ul>li{position:relative;padding:.55cqw 0}.ul>li::before{content:"";position:absolute;left:-1.7cqw;top:1.55cqw;width:.7cqw;height:.7cqw;border-radius:50%;background:var(--pink)}.ul.big{font-size:2.5cqw}.ul.sm{font-size:2cqw}.ul.xs{font-size:1.65cqw}.ul.xs>li{padding:.4cqw 0}.ul.xs>li::before{top:1.2cqw}.ul.in{margin-top:.4cqw}.ul.in>li::before{background:var(--cob)}.ul.lh>li{padding:.35cqw 0}.ul.lh>li::before{top:1.2cqw}
+.quotes{display:grid;gap:1.8cqw}.quotes blockquote,blockquote.small{margin:0;border-left:.5cqw solid var(--pink);padding:1.2cqw 2cqw;background:var(--lab);border-radius:0 1cqw 1cqw 0;font-size:1.95cqw}.quotes cite{display:block;margin-top:.7cqw;font-size:1.5cqw;color:var(--mute);font-style:normal}blockquote.small{font-size:1.35cqw;margin-top:.8cqw;padding:.6cqw 1.4cqw}
+.cd{border-radius:1.2cqw;overflow:hidden;background:var(--lab);display:flex;flex-direction:column}.cd h4{margin:0;padding:.9cqw 1.6cqw;font:800 2.3cqw Archivo,sans-serif;color:var(--bg);background:var(--cob)}.cd>div{padding:1.2cqw 1.6cqw;font-size:2cqw}.cd[data-k=t] h4{background:var(--tea)}.cd[data-k=p] h4{background:var(--pink)}.cd[data-k=c] h4{background:var(--cob)}
+.cd:not(:has(h4))>div{padding:1.6cqw}
+.stack2,.stack3{display:grid;gap:1.6cqw;align-content:start}.stack3 .cd>div{font-size:2.2cqw}
+.fig{display:block;max-width:100%;border-radius:.8cqw;object-fit:cover}.fig.contain{object-fit:contain}.fig.round{border-radius:0;object-fit:contain}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:1.2cqw;align-content:start}.photos.col{grid-template-columns:1fr}.photos .fig{width:100%;height:100%;max-height:19cqw;object-fit:cover}.photos.col .fig{max-height:15cqw}.photos .fig.round,.photos .fig.contain{object-fit:contain}
+.alcance{display:grid;grid-template-columns:1fr 1.15fr;grid-template-rows:minmax(0,1fr);gap:2.4cqw;height:100%}.al-c{display:flex;align-items:center}.al-c{min-height:0;overflow:hidden}.al-c .fig{width:100%;height:100%;object-fit:contain}.al-g{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));gap:1.2cqw;min-height:0}.al-g .fig:last-child{grid-column:span 2}.al-g .fig{width:100%;height:100%;object-fit:cover}
+.figbox{height:100%;display:flex;justify-content:center}.figbox .fig{max-height:100%;width:auto;background:#fff;border:1px solid var(--line)}
+.svgfig{display:block;max-width:100%;max-height:100%;margin:0 auto;height:100%}.svgfig .lg{font:700 22px Archivo,sans-serif;fill:var(--ink)}.svgfig .lg.sm{font:500 17px Inter}.svgfig .lg.on{fill:#fff}.svgfig .ct{font:600 17px Inter;fill:var(--ink)}.svgfig .ct.w{fill:#fff}.svgfig .ct.b{font:800 20px Archivo}
+.cols .svgfig{height:auto;max-height:42cqw}
+.ask{font-size:1.9cqw;margin-top:1.4cqw;color:var(--mute)}.rv{font:600 1.7cqw Inter;margin-top:.8cqw;background:var(--cob);color:var(--bg);border:0;border-radius:.8cqw;padding:.7cqw 1.6cqw;cursor:pointer}
+.reveal{position:absolute;inset:0;background:var(--bg);padding-top:.5cqw;overflow:auto}.reveal[hidden]{display:none}
+.dks .tbl th,.dks .tbl td{font-size:inherit;text-transform:none;letter-spacing:0;line-height:1.25}.tbl{border-collapse:collapse;width:100%;font-size:1.9cqw}.tbl th,.tbl td{border:1px solid var(--lab2);padding:.6cqw 1cqw;text-align:left;vertical-align:top}.tbl th{background:var(--cob);color:var(--bg);font-weight:600}.tbl tbody tr:nth-child(even){background:var(--lab)}
+.tbl.cmp{font-size:1.2cqw}.tbl.cmp td:not(:first-child):not(:last-child){white-space:nowrap}.tbl.cmp th,.tbl.cmp td{padding:.2cqw .6cqw}.tbl.cmp td:first-child{font-weight:600}.tbl.cmp tr.hb td{background:var(--cobbg)}.tbl.cmp tr.hy td{background:var(--c-rec)}.tbl.cmp tr.hy td{color:#15161c}
+.key{font-size:1.3cqw;color:var(--mute);margin-top:.8cqw!important}.kb,.ky{display:inline-block;width:1.6cqw;height:1.1cqw;border-radius:.2cqw;vertical-align:middle;margin-right:.5cqw}.kb{background:var(--cobbg);border:1px solid var(--cob)}.ky{background:var(--c-rec);margin-left:2cqw}
+.tbl.tw2{max-width:75%;margin:0 auto}.tbl.si{font-size:1.6cqw}.tbl.si th,.tbl.si td{padding:.3cqw .8cqw}.tbl.si tr.hl td{background:var(--pinkbg);font-weight:600}.tbl.pre{font-size:1.45cqw;columns:1}.tbl.pre th,.tbl.pre td{padding:.25cqw .8cqw}.tbl.ii{font-size:1.65cqw}.tbl.ii td{padding:.35cqw .8cqw}.tbl.ii td:last-child,.tbl.ii th:last-child{text-align:center;font-weight:700}
+.dks .note{font-size:1.6cqw;color:var(--mute);margin-top:1.2cqw!important}.chip{display:inline-block;font:600 1.2cqw Inter;background:var(--pinkbg);color:var(--pink);border-radius:1cqw;padding:.1cqw .8cqw;margin-right:.5cqw;vertical-align:middle}
+.pair{display:grid;grid-template-columns:1fr 1.4fr;gap:1.6cqw 2.4cqw;align-items:center}.pair .ex{font-size:1.9cqw}.pair .ex p{margin:.4cqw 0}
+.dl{margin:0;display:grid;grid-template-columns:16cqw 1fr;gap:.7cqw 2cqw;font-size:1.9cqw}.dl dt{font:800 2cqw Archivo;color:var(--pink)}.dl dd{margin:0}
+.lnks{display:flex;gap:1.2cqw;align-items:center;flex-wrap:wrap;margin-top:1.4cqw;position:absolute;bottom:0;left:0}.lnks .lt{font-size:1.5cqw;color:var(--mute)}.lnk{font:600 1.5cqw Inter;color:var(--cob);border:2px solid var(--cob);border-radius:2cqw;padding:.4cqw 1.3cqw;text-decoration:none}.lnk:hover{background:var(--cobbg)}
+.eq{background:var(--lab);border-left:.5cqw solid var(--cob);border-radius:0 1cqw 1cqw 0;padding:1.4cqw 2.4cqw;margin:1.4cqw 0;font-size:3cqw;text-align:center}.eq.sm{font-size:2.1cqw;padding:.5cqw 2cqw;margin:.5cqw 0 .8cqw}.eqi{white-space:nowrap}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:3cqw;margin-top:4cqw}.eq.big{font-size:5.5cqw;padding:4cqw 2cqw}.eq.big.g{border-color:var(--tea)}.eq.big.t{border-color:var(--pink)}
+.ladder{height:26cqw;display:flex;gap:1cqw;align-items:stretch;justify-content:center}.lr{margin:0;padding:0;list-style:none;display:grid;grid-auto-rows:1fr;width:7cqw;text-align:center;font-size:1.7cqw}.lr li{border:1px solid var(--lab2);background:var(--lab);font-weight:600;display:flex;align-items:center;justify-content:center}.lr li:nth-child(6){background:var(--pinkbg)}.la{display:flex;flex-direction:column;justify-content:space-between;align-items:center;font:700 1.8cqw Inter;color:var(--cob)}.la i{font-style:normal;font-size:3cqw}.la.up{color:var(--pink)}
+.tree{display:grid;gap:1.4cqw;justify-items:center}.tree .cd{width:52%}.tree .cd:has(h4){text-align:center}.tree .cols{width:100%;height:auto}.tr-m{font-size:2cqw;color:var(--mute);font-style:italic}
+.mez{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw}.mz{background:var(--lab);border-radius:1.2cqw;padding:1.2cqw;font-size:1.7cqw;display:flex;flex-direction:column;gap:.7cqw}.mz b{font:800 2.2cqw Archivo;color:var(--cob)}.mz .fig{width:100%;height:13cqw}
+.gear{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2cqw;align-content:start}.gear .fig{width:100%;height:14cqw;object-fit:cover}
+.rxn{display:flex;align-items:center;gap:1.6cqw;margin-bottom:1.6cqw;font-size:2.6cqw}.bub{width:6cqw;height:6cqw;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font:800 2.6cqw Archivo;color:#fff}.bub.c{background:var(--cob)}.bub.p{background:var(--tea)}.bub.g{background:var(--pink)}.pr{font-style:italic}
+.calib{display:grid;gap:1cqw}.rw{display:flex;align-items:center;gap:1.2cqw;font-size:1.7cqw}.rw .ar{color:var(--pink);font-size:2.6cqw}.cyl,.ins,.rs{border-radius:.9cqw;padding:.8cqw 1.4cqw;font-weight:600}.cyl.c{background:var(--cob);color:var(--bg)}.cyl.t{background:var(--tea);color:var(--bg)}.ins{background:var(--lab);border:2px solid var(--ink)}.rs{background:var(--pinkbg);color:var(--pink)}
+.cal-fig{text-align:center;margin-top:1.2cqw}.cal-fig .fig{display:inline-block;width:auto;height:17cqw;border:1px solid var(--line);background:#fff}.cal-fig .note{margin:.4cqw 0 0!important}
+.flow{display:grid;justify-items:center;gap:.4cqw}.flow i{font-style:normal;color:var(--pink);font-size:1.8cqw;line-height:1}.fb{border-radius:1cqw;padding:.9cqw 3cqw;text-align:center;font-size:2.4cqw;min-width:44cqw}.f1{background:var(--cob);color:var(--bg);font:800 2.4cqw Archivo}.f2{background:var(--cobbg)}.f3{background:var(--teabg)}.f4{background:var(--pinkbg)}
+.rot{display:none}
+.dkc{display:flex;align-items:center;gap:1.2vmin;padding:6px 12px;background:#15161c;color:#e8eaf0;height:52px;box-sizing:border-box;font:500 14px Inter,sans-serif}.dkc button{background:#2a2d38;color:#eceef3;border:0;border-radius:8px;min-width:40px;height:36px;font:600 16px Inter;cursor:pointer;padding:0 12px}.dkc button:hover{background:#3a3e4d}.dkc .sp{flex:1}.dkc .pg{position:relative;flex:1;max-width:420px;height:5px;background:#2a2d38;border-radius:3px;overflow:hidden}.dkc .pg i{position:absolute;left:0;top:0;bottom:0;background:var(--pink);width:0}.dkc .ct2{min-width:64px;text-align:center;font-variant-numeric:tabular-nums}
+.dki{position:absolute;inset:0;background:var(--bg);z-index:5;overflow:auto;padding:3cqw 4.5cqw}.dki[hidden]{display:none}.dki h3{font:800 3cqw Archivo;margin:0 0 1.4cqw}.dki ol{columns:2;column-gap:3cqw;margin:0;padding:0;list-style:none;font-size:1.7cqw}.dki li{break-inside:avoid}.dki button{display:flex;gap:1cqw;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:.55cqw .4cqw;font:inherit;color:var(--ink);cursor:pointer}.dki button:hover,.dki button.cur{background:var(--pinkbg)}.dki b{color:var(--pink);min-width:3cqw;font-weight:700}
+@media(orientation:portrait) and (max-width:700px){.dks{width:100vw}.rot{display:block;text-align:center;color:#cfd2dc;font:14px Inter;padding:6px}}
+html.proj body.dko{zoom:1}
+body.dko{overflow:hidden}
+.dks .q{font-size:2.2cqw;margin:0 0 1.2cqw}.dks .opts{display:grid;gap:.7cqw}.dks .opt{display:flex;align-items:center;gap:1.4cqw;text-align:left;font:inherit;font-size:1.95cqw;color:var(--ink);background:light-dark(#f4f6fc,#1c1e25);border:2px solid light-dark(#dde2ee,#2b2d36);border-radius:1.2cqw;padding:.5cqw 1.4cqw;cursor:pointer}.dks .opt:hover:not(:disabled){border-color:var(--a2)}.dks .opt b{display:inline-flex;align-items:center;justify-content:center;width:3cqw;height:3cqw;flex:none;border-radius:50%;background:var(--fb);font-weight:700}.dks .opt:disabled{cursor:default}.dks .opt.good{background:var(--ft);border-color:var(--a6)}.dks .opt.bad{background:var(--fp);border-color:var(--a10)}.dks .opt.dim{opacity:.55}.dks .xp{visibility:hidden;margin-top:1cqw;font-size:1.65cqw;background:light-dark(#f4f6fc,#1c1e25);border-left:.5cqw solid var(--a2);border-radius:0 1cqw 1cqw 0;padding:.9cqw 1.8cqw}.dks .xp.on{visibility:visible}.dks .xp .rs2{font-weight:800;margin-right:.6cqw}
+.dks .ul.ckl>li::before{border-radius:.3cqw;background:none;border:.25cqw solid var(--a2);width:.9cqw;height:.9cqw;top:1.05cqw;left:-1.9cqw}.sbi{display:flow-root}.dks .ctr{text-align:center;margin:1.2cqw 0 0}.sbi.fl{height:100%}.dks .tree .cols .cd{width:auto}.lr li{line-height:1}.ladder{align-self:start}
+/* Paleta pastel de la clase proyectada */
+.dks{--a1:#e3a2bb;--a2:#9fb6e3;--a3:#3d5a9a;--a4:#b8c9ea;--a5:#efc3d4;--a6:#8fd0c2;--a7:#e4ecfa;--a8:#e3f4ef;--a9:#fbe9f0;--a10:#e68aa9;--fb:light-dark(#c9d8f3,#3a4f80);--ft:light-dark(#c4e7de,#2f6259);--fp:light-dark(#f4cddb,#70405a);--fs:light-dark(#f4e6bd,#6b5a2c);--fg:light-dark(#d5dbe8,#434a5c);--fo:light-dark(#f7d9c2,#6e4a30);--m-cm3:light-dark(#c9d8f3,#46609a);--m-cm2:light-dark(#c4e7de,#357a6e);--m-an:light-dark(#f2a9c4,#c0527f);--m-cm1:light-dark(#dede9a,#8f9132);--m-an2:light-dark(#dede9a,#8f9132);--pk:light-dark(#b5577f,#f0a0c0);--lab:light-dark(#f6f7fb,#1c1e25)}
+.dks .sk{color:var(--pk)}.dks .st{border-bottom-color:var(--a5)}
+.dks .cd h4{overflow-wrap:normal;color:var(--ink);background:var(--fb)}.dks .cd[data-k=t] h4{background:var(--ft)}.dks .cd[data-k=p] h4{background:var(--fp)}.dks .cd[data-k=c] h4{background:var(--fb)}
+.dks .cd{background:light-dark(#f7f8fc,#1c1e25);border:1px solid var(--line)}
+.dks .ul>li::before{background:var(--a1)}.dks .ul.in>li::before{background:var(--a2)}
+.dks .quotes blockquote,.dks blockquote.small{border-left-color:var(--a1);background:light-dark(#f7f8fc,#1c1e25)}
+.dks .eq{border-left-color:var(--a2);background:light-dark(#f4f6fc,#1c1e25)}.dks .eq.big.g{border-color:var(--a6)}.dks .eq.big.t{border-color:var(--a1)}
+.dks .tbl th{background:var(--fb);color:var(--ink)}.dks .tbl,.dks .tbl th,.dks .tbl td{border-color:light-dark(#dde2ee,#2b2d36)}.dks .tbl tbody tr:nth-child(even){background:light-dark(#f7f8fc,#1c1e25)}
+.dks .tbl.cmp tr.hb td{background:var(--a7)}.dks .tbl.cmp tr.hy td{background:var(--fs);color:var(--ink)}.dks .ky{background:var(--fs)}.dks .kb{background:var(--a7);border-color:var(--a2)}.dks .tbl.si tr.hl td{background:var(--fp)}
+.dks .chip{background:var(--fp);color:var(--ink)}.dks .rv{background:var(--fb);color:var(--ink)}.dks .lnk{color:var(--a3);border-color:var(--a4)}.dks .lnk:hover{background:var(--fb)}
+.dks .dl dt{color:var(--pk)}.dks .mz b{color:var(--a3)}.dks .lr li:nth-child(6){background:var(--fp)}.dks .la{color:var(--a3)}.dks .la.up{color:var(--pk)}
+.dks .bub{color:var(--ink)}.dks .bub.c{background:var(--fb)}.dks .bub.p{background:var(--ft)}.dks .bub.g{background:var(--fp)}
+.dks .cyl.c{background:var(--fb);color:var(--ink)}.dks .cyl.t{background:var(--ft);color:var(--ink)}.dks .rs{background:var(--fp);color:var(--ink)}.dks .rw .ar,.dks .flow i{color:var(--pk)}
+.dks .f1{background:var(--fb);color:var(--ink)}.dks .f2{background:var(--a7)}.dks .f3{background:var(--a8)}.dks .f4{background:var(--a9)}
+.dks .svgfig .ct.w,.dks .svgfig .lg.on{fill:var(--ink)}
+.dks .cover{position:relative;overflow:hidden;padding-right:24cqw}.dks .cover .geo{position:absolute;right:0;top:0;height:100%;width:auto}
+.dks .cover{background:linear-gradient(120deg,var(--bg) 55%,var(--a9))}.dks .cover em{color:var(--pk)}
+.dki b{color:var(--pk)}
+.dks .sl{background:linear-gradient(120deg,var(--bg) 55%,var(--a9))}.dks .dki{background:linear-gradient(120deg,var(--bg) 55%,var(--a9))}
+.dks.th-t1{--fb:light-dark(#f9d9bf,#7a4a2a);--ft:light-dark(#f7e6a6,#6b5a2c);--fp:light-dark(#f4c6cf,#70404f);--fs:light-dark(#fbe3a6,#6b5a2c);--fg:light-dark(#eadbd0,#524339);--fo:light-dark(#f7c9b0,#7a4430);--m-cm3:light-dark(#f7cfb0,#9a5f3a);--m-cm2:light-dark(#f6e3a0,#8f7a2e);--m-an:light-dark(#ee8c9c,#c0527f);--m-cm1:light-dark(#f2c46b,#b8872e);--m-an2:light-dark(#f2c46b,#b8872e);--pk:light-dark(#c4553f,#f0a58f);--a1:light-dark(#e8a08a,#c98a76);--a2:light-dark(#efc27a,#c9a05e);--a3:light-dark(#a0452f,#f0b49f);--a4:light-dark(#f0c9b4,#7a5340);--a5:light-dark(#f2c4b0,#5a3a30);--a6:light-dark(#efc27a,#b8923e);--a7:light-dark(#fdeedd,#3d2b20);--a8:light-dark(#fdf3d2,#3b3320);--a9:light-dark(#fde6e6,#3a2428);--a10:light-dark(#e8788f,#c98aa6)}
+.dks.th-t2{--fb:light-dark(#c9dff3,#2f4f70);--ft:light-dark(#c4e7de,#2f6259);--fp:light-dark(#bfe3d0,#2f5f4a);--fs:light-dark(#d4ecf7,#2f5a70);--fg:light-dark(#d5dde8,#434a5c);--fo:light-dark(#cdeae5,#2f5f5a);--m-cm3:light-dark(#c9dff3,#3f6f9a);--m-cm2:light-dark(#c4e7de,#357a6e);--m-an:light-dark(#7fc4dc,#2f86a8);--m-cm1:light-dark(#b6e0c0,#4f9a6a);--m-an2:light-dark(#b6e0c0,#4f9a6a);--pk:light-dark(#2f7f9a,#7cc4dc);--a1:light-dark(#8cc9d6,#5aa0b0);--a2:light-dark(#9fc6e3,#6d9cc4);--a3:light-dark(#2f6a8a,#9fd0e6);--a4:light-dark(#b8d9ea,#4a7090);--a5:light-dark(#bfe0e8,#2f4d58);--a6:light-dark(#8fd0c2,#4fa08f);--a7:light-dark(#e4f1fa,#26384d);--a8:light-dark(#e3f4ef,#1f3a36);--a9:light-dark(#e2f2f6,#1f3640);--a10:light-dark(#79b8cc,#5a98ac)}
+.dks .svgfig .ct.fz{font-size:21px}.dks .svgfig .lg.fz{font-size:26px}
+.dks.th-t4{--fb:light-dark(#cfe8d8,#2f5a45);--ft:light-dark(#cfe3f5,#2f4f70);--fp:light-dark(#f6d9c6,#6e4630);--fs:light-dark(#dff1e3,#2f5a45);--fg:light-dark(#dbe6de,#3f4d44);--fo:light-dark(#d6ecd9,#2f5f4a);--m-cm3:light-dark(#cfe8d8,#3f7a5a);--m-cm2:light-dark(#cfe3f5,#3f6f9a);--m-an:light-dark(#8fd0a8,#2f8a5a);--m-cm1:light-dark(#b6e0c0,#4f9a6a);--m-an2:light-dark(#b6e0c0,#4f9a6a);--pk:light-dark(#2f7a52,#8fd4ac);--a1:light-dark(#9fd3b2,#5f9f78);--a2:light-dark(#9fc6e3,#6d9cc4);--a3:light-dark(#2f6a4a,#9fd8b4);--a4:light-dark(#dcebd9,#47604f);--a5:light-dark(#e8f3e6,#2f4a38);--a6:light-dark(#f2c7a5,#b87f55);--a7:light-dark(#e6f3ea,#26382d);--a8:light-dark(#eef8f0,#22332a);--a9:light-dark(#eaf6ee,#26382d);--a10:light-dark(#7fbf97,#4f9a6c)}
+.dks.th-t3{--fb:light-dark(#f3e8b8,#6b5d2a);--ft:light-dark(#d3e8c4,#3f5f3a);--fp:light-dark(#cfe0f3,#2f4f70);--fs:light-dark(#f9eec2,#6b5d2a);--fg:light-dark(#e6e1d0,#4a463a);--fo:light-dark(#e8e6b4,#5b602c);--m-cm3:light-dark(#f3e8b8,#8f7a2e);--m-cm2:light-dark(#d3e8c4,#4f7a3e);--m-an:light-dark(#e0c070,#a8862f);--m-cm1:light-dark(#c9e5b0,#5f9a4a);--m-an2:light-dark(#c9e5b0,#5f9a4a);--pk:light-dark(#8a6a12,#e6cc78);--a1:light-dark(#e6c46e,#b89a40);--a2:light-dark(#9fc6e3,#6d9cc4);--a3:light-dark(#6f5812,#e6d28f);--a4:light-dark(#e8dcae,#6b5f35);--a5:light-dark(#f0e4b8,#4d4528);--a6:light-dark(#b5d89a,#6fa05a);--a7:light-dark(#f8f1d6,#3a3520);--a8:light-dark(#eef6e0,#2f3a24);--a9:light-dark(#fbf3da,#3a3322);--a10:light-dark(#d9b550,#a8903f)}
+.dks.th-g1{--fb:light-dark(#dcd3f3,#443a72);--ft:light-dark(#e6d3ef,#5d3f72);--fp:light-dark(#d3d9f6,#3a4478);--fs:light-dark(#eadcf5,#52406e);--fg:light-dark(#dedae8,#4a4560);--fo:light-dark(#e3d0ee,#5a3f70);--m-cm3:light-dark(#dcd3f3,#6a58a8);--m-cm2:light-dark(#e6d3ef,#8a5aa8);--m-an:light-dark(#b9a4e6,#7f62c4);--m-cm1:light-dark(#cdb8ec,#7a5ab0);--m-an2:light-dark(#cdb8ec,#7a5ab0);--pk:light-dark(#6a4aa8,#c4aef0);--a1:light-dark(#b9a2e4,#8f7ac0);--a2:light-dark(#c9b6ec,#9d86cc);--a3:light-dark(#5a3f95,#cdb8f0);--a4:light-dark(#dcd0f0,#5d4a90);--a5:light-dark(#e0d6f2,#3e3560);--a6:light-dark(#cbb4e8,#8c6cc0);--a7:light-dark(#efe9fa,#2d2748);--a8:light-dark(#f3e9f8,#352745);--a9:light-dark(#eee8fa,#2a2745);--a10:light-dark(#a88bd8,#8c70c0)}
+.dks.th-p1{--fb:light-dark(#dfe9b8,#4c5a2a);--ft:light-dark(#f3e8b0,#6b5d2a);--fp:light-dark(#c9e5c0,#3c5f3a);--fs:light-dark(#f0e2c0,#6a5a38);--fg:light-dark(#dfe2d0,#4a4d3a);--fo:light-dark(#e6e8b4,#5b602c);--m-cm3:light-dark(#dfe9b8,#6a7d38);--m-cm2:light-dark(#f3e8b0,#9a8530);--m-an:light-dark(#b4d68c,#6a9a3c);--m-cm1:light-dark(#c9e5c0,#5a8a54);--m-an2:light-dark(#c9e5c0,#5a8a54);--pk:light-dark(#587a24,#bcd88a);--a1:light-dark(#b4d68c,#86a860);--a2:light-dark(#d4e49c,#9aae66);--a3:light-dark(#4a6a1c,#c8e09a);--a4:light-dark(#e2eebe,#566a34);--a5:light-dark(#e8f0cc,#3a4a24);--a6:light-dark(#c4dc94,#80a04c);--a7:light-dark(#f3f8e2,#2a331c);--a8:light-dark(#f8f3d6,#363320);--a9:light-dark(#f1f6dc,#2a3320);--a10:light-dark(#9cc46c,#7aa048)}
+
+.dks .tbl.big{font-size:2.1cqw}.dks .tbl.big td,.dks .tbl.big th{padding:.8cqw 1.3cqw}.dks .tbl.num td,.dks .tbl.num th{text-align:center}.dks .cvk{display:inline-block;border-radius:.6cqw;padding:.1cqw 1.2cqw;font-weight:700;min-width:12cqw;text-align:center}.dks .tbl.xs2{font-size:1.6cqw}.dks .tbl.xs2 td,.dks .tbl.xs2 th{padding:.28cqw .9cqw}.dks .tbl.xs3{font-size:1.4cqw}.dks .tbl.xs3 td,.dks .tbl.xs3 th{padding:.2cqw .8cqw}.dks .tbl.sm2{font-size:1.75cqw}.dks .tbl.sm2 td,.dks .tbl.sm2 th{padding:.4cqw 1cqw}.dks .tbl tr.h1 td{background:var(--fp)!important}.dks .tbl tr.h2 td{background:var(--fs)!important}
+.dks .tbl.cmp2{font-size:1.75cqw}.dks .tbl.cmp2 th,.dks .tbl.cmp2 td{text-align:center;vertical-align:middle;padding:.6cqw .8cqw}.dks .tbl.cmp2 th.gc{background:var(--fs)}.dks .tbl.cmp2 tr.sym td{font-size:2.3cqw;background:var(--lab)}.dks .ar2{display:flex;justify-content:space-between;gap:2cqw;margin-top:1.6cqw;font-size:1.8cqw;font-weight:600}.dks .ar2 span{background:var(--fb);border-radius:1cqw;padding:.5cqw 1.4cqw}
+.dks .ol{margin:0;padding-left:3cqw;font-size:2.1cqw}.dks .ol>li{padding:.45cqw 0}.dks .ol>li::marker{color:var(--pk);font-weight:700}.dks .ol.sm{font-size:1.9cqw}
+
+
+@media print{.dk{display:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--line)}
+.ttl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.ttl h1{font-size:clamp(36px,5vw,52px);font-weight:800}
+.sub{color:var(--mute);margin-top:10px;font-size:16px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:flex-end;text-align:right}
+.facts b{display:block;font-family:Archivo,sans-serif;font-size:26px;line-height:1.1;white-space:nowrap}
+.facts span{font-size:13px;color:var(--mute)}
+.year{margin-top:28px}
+.yr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) 22px repeat(29,minmax(0,1fr));gap:3px}
+.wk{height:clamp(64px,9vw,104px);border-radius:3px;background:var(--lab);position:relative;cursor:default;display:flex;align-items:flex-end;justify-content:center;padding-bottom:4px;font-size:11px;color:var(--mute);font-variant-numeric:tabular-nums;transition:transform .15s}
+.wk:hover,.wk:focus-visible{transform:translateY(-3px);outline:none}
+.wk.e{background:var(--c-e)}.wk.ind{background:var(--c-ind);color:#fff}.wk.gru{background:var(--c-gru);color:#fff}.wk.rec{background:var(--c-rec);color:#3a3000}.wk.rp{background:var(--c-rp);color:#fff}.wk.te{background:var(--c-te);color:#fff}
+.vac{display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;transform:rotate(180deg);font-size:12px;color:var(--mute);border-left:1px dashed var(--mute);border-right:1px dashed var(--mute)}
+.ylab{display:flex;justify-content:space-between;gap:12px;margin-top:6px;font-size:13px;color:var(--mute)}
+.fer{display:block;font-size:13px;color:var(--pink);white-space:normal;text-align:left;max-width:16em}
+.wk.hf::before{content:"";position:absolute;top:5px;right:5px;width:6px;height:6px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 2px var(--bg)}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:14px}
+.key i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+#wkinfo{min-height:24px;margin-top:10px;font-size:15px}
+.note{font-size:13px;color:var(--mute);margin-top:6px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:8px;padding:0 max(5vw,16px)}
+.lk{display:flex;gap:4px;overflow-x:auto;flex:1;min-width:0;scrollbar-width:thin}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:14px 12px;font-weight:500;font-size:15px;border-bottom:3px solid transparent}
+nav a:hover,nav a:focus-visible{border-bottom-color:var(--pink);outline:none}
+@media(max-width:900px){nav{position:static}}
+.ctl{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin:-8px 0 14px}
+.tg{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+.tg:hover{background:var(--ink);color:var(--bg)}.tg[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tg svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
+html.proj{--mute:light-dark(#2e313b,#d2d5de);--line:light-dark(#b9bcc8,#4a4d58);--lab2:light-dark(#b9bcc8,#4a4d58)}
+html.proj body{zoom:1.3}
+html.proj .wrap{max-width:1500px}
+html.proj .lead{max-width:none}
+html.proj #tcron th,html.proj #tcron td{border-color:var(--lab2)}
+html.proj .fer{color:var(--pink);font-weight:600}
+@media(max-width:700px){html.proj body{zoom:1}}
+@media(max-width:600px){.ttl{grid-template-columns:1fr}.facts{justify-content:flex-start;text-align:left}.yr{grid-template-columns:repeat(8,minmax(0,1fr))}.vac{grid-column:1/-1;height:26px;writing-mode:horizontal-tb;transform:none;border:0;border-block:1px dashed var(--mute)}.ylab{display:none}.wk{height:52px}}
+</style>
+<header class="band top"><div class="wrap">
+  <div class="ctl" aria-label="Opciones de visualización">
+    <button type="button" class="tg" id="bproj" aria-pressed="false" title="Letra grande y más contraste para proyectar en clase"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M12 16v4M8 20h8"/></svg><span class="lb">Proyector</span></button>
+    <button type="button" class="tg" id="bdark" aria-pressed="false" title="Cambiar entre modo claro y oscuro"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><span class="lb">Modo oscuro</span></button>
+  </div>
+  <div class="ttl">
+    <div>
+      <h1>Química Analítica II</h1>
+      <p class="sub">Tecnólogo Químico · Plan 2024 · Tercer año, régimen anual · Sede LATU · UdelaR – DGETP-UTU – UTEC</p>
+    </div>
+  </div>
+</div></header>
+
+<nav class="mm"><div class="wrap">
+  <div class="lk" role="tablist" aria-label="Menús principales">
+    <a href="#menu-generalidades" role="tab" id="mt-generalidades" aria-controls="menu-generalidades" data-m="generalidades">Generalidades</a>
+    <a href="#menu-teorico" role="tab" id="mt-teorico" aria-controls="menu-teorico" data-m="teorico">Teórico</a>
+    <a href="#menu-practico" role="tab" id="mt-practico" aria-controls="menu-practico" data-m="practico">Práctico</a>
+    <a href="#menu-especiales" role="tab" id="mt-especiales" aria-controls="menu-especiales" data-m="especiales">Trabajos especiales</a>
+    <a href="#menu-herramientas" role="tab" id="mt-herramientas" aria-controls="menu-herramientas" data-m="herramientas">Herramientas</a>
+    <a href="#menu-bibliografia" role="tab" id="mt-bibliografia" aria-controls="menu-bibliografia" data-m="bibliografia">Bibliografía y Sitios de Interés</a>
+  </div>
+</div></nav>
+<style>
+nav.mm{padding:14px 0}nav.mm .wrap{justify-content:center}nav.mm .lk{flex:0 1 auto;justify-content:center;flex-wrap:wrap;gap:10px;overflow:visible}
+nav.mm a{--bt:#f4e3a1;--bs:#f0d46a;font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:17px;padding:11px 26px;border:2px solid transparent;border-radius:999px;background:var(--bt);color:#2b2a20;transition:transform .12s,box-shadow .12s}
+nav.mm a[data-m=teorico]{--bt:#c3d5f3;--bs:#9fbbea}nav.mm a[data-m=practico]{--bt:#dccdf2;--bs:#bfa6e6}nav.mm a[data-m=especiales]{--bt:#c6e8cb;--bs:#98d3a2}nav.mm a[data-m=herramientas]{--bt:#f8d5c0;--bs:#f0b08a}nav.mm a[data-m=bibliografia]{--bt:#f3c9dc;--bs:#e8a3c4}
+nav.mm a:hover,nav.mm a:focus-visible{border-bottom-color:transparent;border-color:var(--ink);transform:translateY(-1px)}
+nav.mm a[aria-selected=true]{background:var(--bs);border-color:var(--ink);box-shadow:0 2px 0 var(--ink)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) nav.mm a{--bt:#6b5f2a;--bs:#a08f33;color:#f4f1e2}:root:not([data-theme=light]) nav.mm a[data-m=teorico]{--bt:#2e4570;--bs:#4a6aa8}:root:not([data-theme=light]) nav.mm a[data-m=practico]{--bt:#4b3a6e;--bs:#7559a8}:root:not([data-theme=light]) nav.mm a[data-m=especiales]{--bt:#2c5a36;--bs:#439254}:root:not([data-theme=light]) nav.mm a[data-m=herramientas]{--bt:#6e4630;--bs:#a8693f}:root:not([data-theme=light]) nav.mm a[data-m=bibliografia]{--bt:#6e3552;--bs:#a8537f}}
+:root[data-theme=dark] nav.mm a{--bt:#6b5f2a;--bs:#a08f33;color:#f4f1e2}:root[data-theme=dark] nav.mm a[data-m=teorico]{--bt:#2e4570;--bs:#4a6aa8}:root[data-theme=dark] nav.mm a[data-m=practico]{--bt:#4b3a6e;--bs:#7559a8}:root[data-theme=dark] nav.mm a[data-m=especiales]{--bt:#2c5a36;--bs:#439254}:root[data-theme=dark] nav.mm a[data-m=herramientas]{--bt:#6e4630;--bs:#a8693f}:root[data-theme=dark] nav.mm a[data-m=bibliografia]{--bt:#6e3552;--bs:#a8537f}
+.exh{font:800 24px Archivo,sans-serif;margin:34px 0 4px}.exlead{color:var(--mute);margin:0 0 6px;font-size:15px}
+.exc{border:2px solid var(--kc);border-left-width:10px;border-radius:12px;background:var(--kbg);margin-top:14px;overflow:hidden}
+.exc>summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:baseline;padding:14px 20px;flex-wrap:wrap}.exc>summary::-webkit-details-marker{display:none}
+.exc>summary::after{content:"+";margin-left:auto;font:700 24px Archivo,sans-serif;color:var(--kt)}.exc[open]>summary::after{content:"\2212"}
+.exc>summary:focus-visible{outline:2px solid var(--pink);outline-offset:-4px}
+.exn{font:800 22px Archivo,sans-serif;color:var(--kt);min-width:1.4em}.ext{font:800 20px Archivo,sans-serif;color:var(--kt);flex:1 1 240px;min-width:0}.exk{color:var(--mute);font-size:14px}
+.exb{padding:2px 20px 18px;background:var(--bg);border-top:1px solid var(--kc)}
+.exs{font:800 17px Archivo,sans-serif;margin:20px 0 4px;color:var(--kt);display:flex;gap:10px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.ans{margin:10px 0 2px;border:1.5px solid var(--kc);border-radius:10px;background:var(--bg)}.ans>summary{list-style:none;cursor:pointer;padding:7px 14px;font:700 13px Archivo,sans-serif;color:var(--kt);letter-spacing:.04em;text-transform:uppercase;display:flex;align-items:center;gap:8px}.ans>summary::-webkit-details-marker{display:none}.ans>summary::before{content:"\25B8";font-size:12px}.ans[open]>summary::before{content:"\25BE"}.ans>summary:focus-visible{outline:2px solid var(--pink);outline-offset:2px}.ansb{padding:2px 16px 10px;border-top:1px dashed var(--kc);font-size:.95em}.ansb p{margin:7px 0;line-height:1.55}.ansb .erx{margin:6px 0;overflow-x:auto}
+.ep{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:6px;padding:12px 0;border-bottom:1px solid var(--line)}.ep:last-child{border-bottom:0}
+.epn{font:800 16px Archivo,sans-serif;color:var(--kt)}
+.exb p{margin:0 0 8px;line-height:1.55;text-align:justify;hyphens:auto;-webkit-hyphens:auto}.exb p.c{text-align:center}.exb p.et{font:700 15px Archivo,sans-serif;margin:14px 0 4px;text-align:left}.exb p.enota{color:var(--mute);font-size:14px}.exb sub,.exb sup{line-height:0}
+.es,.eb{margin:4px 0 10px;padding:0}.es{list-style:none}.es li{display:grid;grid-template-columns:1.7em minmax(0,1fr);gap:4px;margin:4px 0;line-height:1.5}.el{font-weight:700;color:var(--kt)}
+.eb{padding-left:1.4em}.eb li{margin:4px 0;line-height:1.5}
+.erx{margin:4px 0 10px;overflow-x:auto;text-align:center}
+.etw{overflow-x:auto;margin:8px 0}.ept{width:auto;min-width:40%;border-collapse:collapse;font-size:14px;background:var(--lab)}.ept th,.ept td{border:1px solid var(--line);padding:5px 12px;text-align:left}.ept th{background:var(--lab2);font-weight:700;color:var(--ink)}.ept-c th,.ept-c td{text-align:center}
+.ef{margin:10px 0;text-align:center}.ef img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+.sublk{border-bottom:1px solid var(--line);background:var(--bg)}
+.sublk .wrap{display:flex;justify-content:center;gap:4px;overflow-x:auto;padding:0 max(5vw,16px);scrollbar-width:thin}
+.sublk a{flex:none;color:var(--mute);text-decoration:none;padding:10px 12px;font-size:14px;font-weight:500;border-bottom:2px solid transparent}
+.sublk a[aria-current=true]{color:var(--ink);border-bottom-color:var(--pink)}
+.sublk a:hover,.sublk a:focus-visible{color:var(--ink);border-bottom-color:var(--pink);outline:none}
+.soon{max-width:68ch;border:2px dashed var(--lab2);border-radius:10px;padding:22px 24px;margin-top:18px;color:var(--mute)}
+.soon b{display:block;color:var(--ink);font-family:Archivo,sans-serif;font-size:20px;margin-bottom:4px}
+@media(max-width:600px){nav.mm a{padding:9px 16px;font-size:15px}}
+</style>
+<div class="sublk" id="sublk"><div class="wrap"><a href="#curso">El curso</a><a href="#contenidos">Contenidos</a><a href="#cronograma">Cronograma</a><a href="#evaluacion">Evaluación</a><a href="#practico">Aprobación del práctico</a><a href="#calculadora">Calculadora</a></div></div>
+
+<div class="pn" id="menu-generalidades" role="tabpanel" aria-labelledby="mt-generalidades">
+<style>.foot{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px}.foot p{max-width:68ch}footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}@media(max-width:800px){.foot{grid-template-columns:1fr}}</style>
+<section class="band" id="curso"><div class="wrap foot">
+  <div>
+    <h2>El curso</h2>
+    <p>El curso continúa a Química Analítica I y se centra en el análisis instrumental: cómo se elige, se pone a punto y se controla un método para que sus resultados sean confiables.</p>
+    <p>El primer bloque trata la calidad en el laboratorio analítico: la calificación de equipos, la validación de métodos y la incertidumbre de medida. El segundo bloque trata las técnicas instrumentales de uso habitual en el laboratorio: la espectrometría atómica de emisión y de absorción en llama (FAES y FAAS) y las técnicas cromatográficas, líquida de alta resolución (HPLC) y gaseosa (GC).</p>
+    <p>Las clases teóricas exponen los fundamentos de cada técnica y de las herramientas de calidad. Las clases prácticas son de trabajo experimental en grupo, en módulos de varias semanas por técnica, y el año cierra con un trabajo especial.</p>
+  </div>
+  <div><table><tbody>
+    <tr><th>Instituciones</th><td>UdelaR – DGETP-UTU – UTEC</td></tr>
+    <tr><th>Sede</th><td>LATU</td></tr>
+    <tr><th>Teórico</th><td class="n">2 h 15 min semanales</td></tr>
+    <tr><th>Práctico</th><td class="n">4 h 30 min semanales</td></tr>
+    <tr><th>Previa</th><td>Química Analítica I</td></tr>
+    <tr><th>Docentes y horarios</th><td>A confirmar</td></tr>
+  </tbody></table></div>
+</div></section>
+
+<style>#contenidos{background:var(--lab)}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:36px}.uni{padding-left:22px;margin:0}.uni li{padding:3px 0}.tag{display:inline-block;font-size:13px;padding:1px 8px;border-radius:10px;white-space:nowrap}.tag.i{background:var(--lab2)}.tag.g{background:var(--teabg);color:var(--tea)}.tag.e{background:var(--cobbg);color:var(--cob)}@media(max-width:900px){.two{grid-template-columns:1fr}}</style>
+<section class="band" id="contenidos"><div class="wrap">
+  <h2 id="h-cont">Contenidos</h2>
+  <div class="two">
+    <div><h3>Curso teórico</h3><ol class="uni" id="uni"></ol></div>
+    <div><h3>Curso práctico</h3><div class="scroll"><table class="stack" id="tprac"><thead><tr><th class="n">N.º</th><th>Actividad</th><th>Modalidad</th></tr></thead><tbody></tbody></table></div></div>
+  </div>
+</div></section>
+
+<style>
+.cr{border:2px solid var(--ink);border-radius:10px;overflow:hidden;margin-top:20px}
+#tcron{border-collapse:separate;border-spacing:0;font-size:15px}
+#tcron th,#tcron td{border-bottom:1px solid var(--lab2);border-right:1px solid var(--lab2);padding:10px 12px}
+#tcron th:last-child,#tcron td:last-child{border-right:0}
+#tcron thead th{background:var(--ink);color:var(--bg);font-size:14px;font-weight:600;padding-block:12px}
+#tcron tbody tr:nth-child(even of :not(.mes,.rc)) td{background:color-mix(in srgb,var(--lab) 70%,var(--bg))}
+#tcron .sem{width:4.2em;text-align:center;font-family:Archivo,sans-serif;font-size:20px;font-weight:800;border-left:6px solid var(--k,var(--lab2))}
+#tcron .fch{width:9.5em;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mute)}
+#tcron tbody tr.mes td{background:var(--lab);font-family:Archivo,sans-serif;font-weight:700;font-size:13px;letter-spacing:.02em;color:var(--ink);padding-block:6px;border-left:0}
+#tcron tbody tr.rc td{background:var(--c-rec);color:#3a3000;font-weight:600;text-align:center}
+#tcron tbody tr:last-child td{border-bottom:0}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap;background:var(--k);color:var(--kc,#fff)}
+.t-e{--k:var(--c-e);--kc:light-dark(#1e3b17,#dff3d6)}.t-ind{--k:var(--c-ind)}.t-gru{--k:var(--c-gru)}.t-rec{--k:var(--c-rec);--kc:#3a3000}.t-rp{--k:var(--c-rp)}.t-te{--k:var(--c-te)}
+#tcron tbody tr.t-rec td{background:color-mix(in srgb,var(--c-rec) 38%,var(--bg))!important;font-weight:700}#tcron tbody tr.t-rp td{background:color-mix(in srgb,var(--c-rp) 26%,var(--bg))!important;font-weight:700}
+#tcron tbody tr.sp td{font-weight:600;text-align:center;color:var(--ink);background:var(--spc)}#tcron tbody tr.sp td.fch{font-weight:400;color:var(--mute)}#tcron tbody tr.sp td.sem{border-left:6px solid var(--spk);color:var(--mute)}
+.sp-p{--spc:light-dark(#fbe9d0,#4a3a22);--spk:#e0a030}.sp-x{--spc:light-dark(#d9ead3,#2c4a25);--spk:#5aa05a}.sp-r{--spc:light-dark(#b9d6dd,#2f4f58);--spk:#4f93a6}.sp-q{--spc:light-dark(#dcd3f3,#443a72);--spk:#7d63c0}.sp-l{--spc:light-dark(#fff2cc,#4a4222);--spk:#d9b93c}
+#tcron tbody tr.sm td{background:var(--ink);color:var(--bg);font-family:Archivo,sans-serif;font-weight:800;font-size:15px;letter-spacing:.02em;padding-block:8px}
+.des{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:16px}.des table{width:100%;border-collapse:collapse;font-size:14px;border:2px solid var(--ink);border-radius:8px;overflow:hidden}.des th{background:var(--c-rec);color:#3a3000;padding:6px 10px}.des td{padding:6px 10px;border-top:1px solid var(--lab2)}.des td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.cr{border-width:1.5px}#tcron{font-size:14px}#tcron tr:not(.mes):not(.rc){border-left:6px solid var(--k);border-bottom:1px solid var(--lab2);padding:8px 10px}#tcron td,#tcron .sem,#tcron .fch{border:0;padding:3px 0;width:auto;text-align:right;white-space:normal;background:none!important}#tcron .sem{font-size:17px}#tcron .mes,#tcron .rc{display:block}#tcron .mes td,#tcron .rc td{display:block;padding:8px 10px;text-align:left}#tcron .mes td::before,#tcron .rc td::before{content:none}#tcron tbody tr.rc td{background:var(--c-rec)!important}#tcron tbody tr.mes td{background:var(--lab)!important}}
+</style>
+<section class="band" id="cronograma"><div class="wrap">
+  <h2>Cronograma: 32 semanas de clase en dos semestres, del 8 de marzo al 26 de noviembre</h2>
+  <p class="lead">El curso es anual: 16 semanas de clase por semestre, con parciales, exámenes y receso entre ellos. Las prácticas son grupales y se organizan en módulos de dos o tres semanas por técnica: calificación de equipos y validación en el primer semestre, junto con la espectrometría atómica; HPLC y GC en el segundo. Hay una semana de recuperación por semestre. El trabajo especial ocupa las semanas 25 a 32 y se defiende en la semana de recuperación y defensas de diciembre.</p>
+  <div class="scroll cr"><table class="stack" id="tcron"><thead><tr><th>Semana</th><th>Fechas</th><th>Teórico</th><th>Práctico</th><th>Modalidad</th></tr></thead><tbody></tbody></table></div>
+  <div class="des"><table><thead><tr><th colspan="2">Fechas para desistir de cursos</th></tr></thead><tbody><tr><td>Primer semestre</td><td>12/4 a 15/4</td></tr><tr><td>Segundo semestre</td><td>30/8 a 3/9</td></tr></tbody></table></div>
+  <p class="note">Calendario adaptado del Calendario Anual 2026 (Plan 2024, Tecnólogo Químico, Sede LATU), con todas las semanas desplazadas 52 semanas, y la Semana de Turismo en la fecha de 2027 (22 al 26 de marzo). Las fechas de parciales, exámenes, receso y desistimiento son supuestas hasta que se publique el calendario 2027. La distribución de los temas y los módulos por semana es tentativa. Feriados de 2027 marcados en rosado: los trasladados al lunes están indicados.</p>
+</div></section>
+
+<style>
+#evaluacion{background:var(--lab)}
+.formula{font-family:Archivo,sans-serif;font-size:clamp(22px,3vw,32px);font-weight:700;margin:6px 0 18px;white-space:normal}
+.formula em{font-style:normal;color:var(--pink)}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:18px}
+.card h3{margin-top:0}.card p{margin:6px 0}
+.mins{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
+.mins div{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.mins b{display:block;font-family:Archivo,sans-serif;font-size:30px}
+.mins span{font-size:14px;color:var(--mute)}
+@media(max-width:820px){.g3{grid-template-columns:1fr}.mins{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="evaluacion"><div class="wrap">
+  <h2>Evaluación: teórico 40 %, laboratorio 40 %, trabajo especial 20 %</h2>
+  <p>La ganancia del curso de Química Analítica II se determina a partir de las notas del teórico (NT), del práctico (NL) y del trabajo especial (NTE) según la ecuación:</p>
+  <div class="formula" style="overflow-x:auto;text-align:center">\[\mathrm{NF}=0{,}4\cdot\mathrm{NT}+0{,}4\cdot\mathrm{NL}+0{,}2\cdot\mathrm{NTE}\]</div>
+  <p class="lead" style="margin-top:0">NF: nota final. NT: promedio de los parciales del teórico. NL: nota de laboratorio. NTE: nota del trabajo especial.</p>
+  <div class="g3">
+    <div class="card"><h3>Teórico (NT)</h3><p>4 parciales de 12 puntos. NT es el promedio de los cuatro.</p></div>
+    <div class="card"><h3>Laboratorio (NL)</h3><p>Seis módulos prácticos grupales. Cada módulo se califica con las preguntas previas o una instancia oral, el desarrollo en el laboratorio y el informe.</p><p><b>NL = promedio de los módulos, en escala de 12</b></p></div>
+    <div class="card"><h3>Trabajo especial (NTE)</h3><p>Grupal, 12 puntos: propuesta y diagramación, ejecución en el laboratorio, informe y presentación oral.</p></div>
+  </div>
+  <h3>Partes que se califican en cada módulo</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>Módulo</th><th>Preguntas previas u oral</th><th>Desarrollo</th><th>Informe</th></tr></thead><tbody>
+    <tr><td>Calificación de equipos</td><td>–</td><td>✓</td><td>✓</td></tr>
+    <tr><td>Validación de un método</td><td>Preguntas previas</td><td>✓</td><td>✓</td></tr>
+    <tr><td>Emisión atómica (FAES)</td><td>Oral</td><td>✓</td><td>✓</td></tr>
+    <tr><td>Absorción atómica (FAAS)</td><td>Preguntas previas</td><td>✓</td><td>✓</td></tr>
+    <tr><td>HPLC</td><td>Oral</td><td>✓</td><td>✓</td></tr>
+    <tr><td>GC</td><td>Preguntas previas</td><td>✓</td><td>–</td></tr>
+  </tbody></table></div>
+  <h3>Para aprobar el curso, las notas deben cumplir simultáneamente las cuatro condiciones</h3>
+  <div class="mins"><div><b>NF ≥ 7</b><span>Nota final (NF)</span></div><div><b>NT ≥ 5</b><span>Teórico (NT)</span></div><div><b>NL ≥ 6</b><span>Laboratorio (NL)</span></div><div><b>NTE ≥ 6</b><span>Trabajo especial (NTE)</span></div></div>
+</div></section>
+
+
+<style>#practico{background:var(--teabg)}.cond{counter-reset:c;list-style:none;padding:0;margin:14px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.cond li{background:var(--bg);border-radius:8px;padding:16px;font-size:16px}.cond b{font-family:Archivo,sans-serif;font-size:22px;display:block;margin-bottom:4px}@media(max-width:820px){.cond{grid-template-columns:1fr}}</style>
+<section class="band" id="practico"><div class="wrap">
+  <h2>Aprobación del práctico sin llegar a NF 7</h2>
+  <p class="lead">Si no llegás a NF 7, podés aprobar la parte experimental (laboratorio y trabajo especial) cumpliendo las tres condiciones. Lo aprobó la Comisión Honoraria de la Carrera en abril de 2025.</p>
+  <ol class="cond">
+    <li><b>0,67·NL + 0,33·NTE ≥ 7</b>Laboratorio y trabajo especial ponderados.</li>
+    <li><b>NL ≥ 6 y NTE ≥ 6</b>Ninguna de las dos notas por debajo de 6.</li>
+    <li><b>NT ≥ 3</b>Promedio de los parciales del teórico.</li>
+  </ol>
+  <p>Conservás las notas de laboratorio y de trabajo especial durante un año, y al año siguiente solo rendís el teórico. Si ese año no llegás a NF 7 con la fórmula general, recursás toda la materia. Si cumplís las condiciones, podés elegir aprobar la parte experimental o cursar todo de nuevo.</p>
+</div></section>
+
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+.inp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.inp label{display:block;font-size:14px;color:var(--mute);margin-bottom:4px;white-space:nowrap}
+.inp input{width:100%;font:16px Inter,sans-serif;padding:10px;border:1px solid var(--lab2);border-radius:6px;background:var(--bg);color:var(--ink);min-height:44px}
+.inp input:focus-visible{outline:2px solid var(--pink);outline-offset:1px}
+.grp{grid-column:1/-1;font-weight:600;margin-top:8px}
+.res{position:sticky;top:70px;border-radius:10px;padding:22px;background:var(--pinkbg)}
+.res .big{font-family:Archivo,sans-serif;font-size:clamp(56px,8vw,84px);font-weight:800;line-height:1}
+.res .verd{font-size:18px;font-weight:600;margin:8px 0 14px}
+.chk{list-style:none;padding:0;margin:0;font-size:15px}.chk li{padding:5px 0;border-top:1px solid color-mix(in srgb,var(--ink) 12%,transparent);display:flex;justify-content:space-between;gap:10px}
+.ok{color:var(--tea);font-weight:600}.no{color:var(--pink);font-weight:600}
+.ok::before{content:"✓ "}.no::before{content:"✗ "}
+.res{transition:background-color .3s,color .3s}
+.top-r{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.emo{font-size:clamp(56px,8vw,80px);line-height:1}
+.emo:empty{display:none}
+.res.s-no{background:#d32f2f;color:#fff}
+.res.s-prac{background:#f6d143;color:#2b2300}
+.res.s-ok{background:#2e7d32;color:#fff}
+.res.s-top{background:#6a1fb5;color:#fff}
+.res.s-oro{background:#000;color:#fff;box-shadow:inset 0 0 0 3px #d4af37}
+.res.s-oro .big{color:#f2c94c}
+.res.s-oro .ok,.res.s-oro .no,.res.s-top .ok,.res.s-top .no,.res.s-no .ok,.res.s-no .no,.res.s-prac .ok,.res.s-prac .no,.res.s-ok .ok,.res.s-ok .no{color:inherit}
+.res.s-oro .chk li,.res.s-top .chk li,.res.s-no .chk li,.res.s-prac .chk li,.res.s-ok .chk li{border-top-color:color-mix(in srgb,currentColor 30%,transparent)}
+.res.s-oro button,.res.s-top button,.res.s-no button,.res.s-prac button,.res.s-ok button{border-color:currentColor;color:inherit}
+.res.s-oro button:hover,.res.s-top button:hover,.res.s-no button:hover,.res.s-ok button:hover{background:#fff;color:#1a1a1a}.res.s-prac button:hover{background:#2b2300;color:#f6d143}
+.res .emo{animation:pop .35s ease-out}@keyframes pop{from{transform:scale(.6)}to{transform:scale(1)}}
+.btns{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+button:hover{background:var(--ink);color:var(--bg)}button:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+@media(max-width:820px){.calc{grid-template-columns:1fr}.res{position:static}.inp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="calculadora"><div class="wrap">
+  <h2>Calculadora de nota final</h2>
+  <p class="lead">Ingresá tus notas de 0 a 12. Los campos vacíos no se cuentan en los promedios, así que podés usarla durante el año. Los valores cargados son un ejemplo; el botón «Ejemplo al azar» genera otros casos.</p>
+  <div class="calc">
+    <form class="inp" id="f" autocomplete="off">
+      <div class="grp">Parciales del teórico</div>
+      <div><label for="p1">Parcial 1</label><input id="p1" type="number" min="0" max="12" step="0.1" inputmode="decimal"></div>
+      <div><label for="p2">Parcial 2</label><input id="p2" type="number" min="0" max="12" step="0.1" inputmode="decimal"></div>
+      <div><label for="p3">Parcial 3</label><input id="p3" type="number" min="0" max="12" step="0.1" inputmode="decimal"></div>
+      <div><label for="p4">Parcial 4</label><input id="p4" type="number" min="0" max="12" step="0.1" inputmode="decimal"></div>
+      <div class="grp">Laboratorio (módulos prácticos)</div>
+      <div><label for="m1">Calificación</label><input id="m1" type="number" min="0" max="12" step="0.1" inputmode="decimal"></div>
+      <div><label for="m2">Validación</label><input id="m2" type="number" min="0" max="12" step="0.1" inputmode="decimal"></div>
+      <div><label for="m3">FAES</label><input id="m3" type="number" min="0" max="12" step="0.1" inputmode="decimal"></div>
+      <div><label for="m4">FAAS</label><input id="m4" type="number" min="0" max="12" step="0.1" inputmode="decimal"></div>
+      <div><label for="m5">HPLC</label><input id="m5" type="number" min="0" max="12" step="0.1" inputmode="decimal"></div>
+      <div><label for="m6">GC</label><input id="m6" type="number" min="0" max="12" step="0.1" inputmode="decimal"></div>
+      <div></div><div></div>
+      <div class="grp">Trabajo especial</div>
+      <div><label for="te">Nota TE</label><input id="te" type="number" min="0" max="12" step="0.1" inputmode="decimal"></div>
+    </form>
+    <div class="res" aria-live="polite">
+      <div class="top-r"><div class="big" id="nf">–</div><div class="emo" id="emo" aria-hidden="true"></div></div>
+      <div class="verd" id="verd">Nota final</div>
+      <ul class="chk" id="chk"></ul>
+      <div class="btns"><button type="button" id="ex">Ejemplo al azar</button><button type="button" id="clr">Borrar todo</button></div>
+    </div>
+  </div>
+  <p class="note">Cada módulo se ingresa ya llevado a escala de 12.</p>
+</div></section>
+
+</div>
+
+<div class="pn" id="menu-teorico" role="tabpanel" aria-labelledby="mt-teorico" hidden>
+<style>.dkcard .sub2{display:inline-block;font:600 13px Inter,sans-serif;color:var(--kt);border:1.5px dashed var(--kc);border-radius:8px;padding:9px 16px}</style>
+<section class="band"><div class="wrap">
+  <h2>Teórico</h2>
+  <p class="lead">Las clases teóricas del curso, en tres bloques: calidad en el laboratorio analítico, espectrometría atómica y técnicas cromatográficas. Las clases proyectables se irán sumando a medida que estén listas.</p>
+  <div id="temas-teoricos"></div>
+</div></section>
+</div>
+
+<style>
+.cr .pt{border-collapse:separate;border-spacing:0;font-size:15px;margin:0}.pt th,.pt td{border-bottom:1px solid var(--lab2);border-right:1px solid var(--lab2);padding:10px 12px}.pt th:last-child,.pt td:last-child{border-right:0}.pt thead th{background:var(--ink);color:var(--bg);font-size:14px;font-weight:600;padding-block:12px}.pt tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--lab) 70%,var(--bg))}.pt tbody tr:hover td{background:var(--lab)}.pt td.sw{border-left:6px solid var(--k,var(--lab2));font:800 18px Archivo,sans-serif;color:var(--cob);text-align:center;width:5.5em;vertical-align:middle;white-space:nowrap}.pt tbody tr:last-child td{border-bottom:0}.pt td .pill{font-size:12.5px}.pt th.sm{text-align:center}.pt td.pn2{font:800 18px Archivo,sans-serif;color:var(--pink);width:3em}.pt td{vertical-align:middle}.pt .sub{display:block;color:var(--mute);font-size:14px}.pt tr.pe td{color:var(--mute)}.pt tr.pe b{font-weight:500;color:var(--ink)}
+@media(max-width:700px){.pt th:nth-child(4),.pt td:nth-child(4),.pt th:nth-child(5),.pt td:nth-child(5){display:none}.cr .pt{font-size:14px}.pt th,.pt td{padding:8px 4px}.pt thead th{font-size:12.5px}.pt td.sw{border-left-width:4px;font-size:15px;width:auto}.pt td.pn2{font-size:16px;width:auto}.pt td .sub{font-size:12.5px}}
+</style>
+<div class="pn" id="menu-practico" role="tabpanel" aria-labelledby="mt-practico" hidden>
+<style>.pl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 32px;padding:0;list-style:none;margin:16px 0 0}.pl li{border-top:2px solid var(--ink);padding-top:10px}.pl b{display:block;margin-bottom:2px}@media(max-width:700px){.pl{grid-template-columns:1fr}}</style>
+<section class="band" id="pautas"><div class="wrap"><div style="background:var(--pinkbg);border-radius:14px;padding:clamp(18px,3vw,32px)">
+  <h2 style="margin-top:0">Pautas de laboratorio: llegar con el módulo estudiado</h2>
+  <p class="lead">En el laboratorio de análisis instrumental se trabaja con equipos compartidos y tiempos de uso acotados: cada grupo tiene que llegar sabiendo qué va a medir, en qué orden y con qué soluciones.</p>
+  <ul class="pl">
+    <li><b>Antes del módulo</b>Leer la guía, responder las preguntas previas o preparar la instancia oral, y llevar diagramada la preparación de patrones y muestras.</li>
+    <li><b>En el laboratorio</b>Túnica, lentes de seguridad, calzado cerrado, y las normas de uso de cada equipo: gases y llama en FAES y FAAS, solventes y presión en HPLC, gases portadores en GC.</li>
+    <li><b>Registro</b>Todos los datos crudos en el cuaderno (masas, volúmenes, diluciones, condiciones del equipo, señales y cromatogramas) con unidades y sin borrar.</li>
+    <li><b>Informe</b>Curva de calibración con su evaluación, resultado con su incertidumbre, cifras significativas correctas y una discusión breve frente al valor de referencia o la especificación.</li>
+    <li><b>Grupos</b>Las prácticas y el trabajo especial se hacen en grupos de hasta 3 personas.</li>
+    <li><b>Equipos</b>Encendido, estabilización, limpieza y apagado según el procedimiento de cada equipo, y registro de uso en su planilla.</li>
+  </ul>
+</div></div></section>
+<section class="band" id="protocolos"><div class="wrap">
+  <h2>Módulos prácticos del curso</h2>
+  <p class="lead">Cada módulo tendrá su propia página con el protocolo completo: objetivos, conocimientos requeridos, parte experimental, evaluación y preguntas de autocontrol. Por ahora están en preparación.</p>
+  <div class="scroll cr"><table class="pt"><thead><tr><th class="sm">Semanas</th><th>N.º</th><th>Actividad</th><th>Técnica</th><th>Modalidad</th></tr></thead><tbody id="tpt"></tbody></table></div>
+</div></section>
+</div>
+
+<div class="pn" id="menu-herramientas" role="tabpanel" aria-labelledby="mt-herramientas" hidden>
+<style>
+#herramientas{background:var(--lab)}
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:28px;align-items:center;background:var(--bg);border:2px solid var(--ink);border-radius:12px;padding:clamp(18px,3vw,32px);margin-top:18px;color:var(--ink);text-decoration:none;transition:transform .15s,box-shadow .15s}
+.tool:hover,.tool:focus-visible{transform:translateY(-2px);box-shadow:6px 6px 0 var(--ink);outline:none}
+.tool h3{font-size:clamp(28px,3.6vw,40px);margin:0 0 8px}
+.tool p{margin:0 0 16px;color:var(--mute)}
+.go{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:8px;background:var(--pink);color:#fff;font-weight:600}
+.tl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;list-style:none;margin:0;padding:0}
+.tl li{border-left:4px solid var(--c-gru);background:var(--lab);border-radius:4px;padding:10px 12px;font-size:15px}
+.tl b{display:block}
+@media(max-width:760px){.tool{grid-template-columns:1fr}.tl{grid-template-columns:1fr}}
+</style>
+<section class="band" id="herramientas"><div class="wrap">
+  <h2>Herramientas</h2>
+  <p class="lead">Aplicaciones de apoyo para el tratamiento de datos en el laboratorio y los informes. En este curso son centrales la regresión de las curvas de calibración, los parámetros de validación y el presupuesto de incertidumbre.</p>
+  <a class="tool" href="https://pablobuccino-create.github.io/EstadisticApp/index.html" target="_blank" rel="noopener">
+    <div>
+      <h3>EstadisticApp</h3>
+      <p>Análisis estadístico para química analítica. Los cálculos se hacen en el navegador y los datos no se envían a ningún servidor.</p>
+      <span class="go">Abrir EstadisticApp →</span>
+    </div>
+    <ul class="tl">
+      <li><b>Regresión lineal</b>Curvas de calibración, linealidad, LOD y LOQ</li>
+      <li><b>Exactitud analítica</b>Materiales de referencia y recuperaciones</li>
+      <li><b>Incertidumbre</b>Presupuesto según Eurachem/CITAC y GUM</li>
+      <li><b>ANOVA con Tukey</b>Precisión intermedia y comparación de grupos</li>
+      <li><b>Test t</b>Contra un valor de referencia o entre dos grupos</li>
+      <li><b>Estadística descriptiva</b>Media, desviación, RSD, intervalos de confianza y atípicos</li>
+    </ul>
+  </a>
+</div></section>
+</div>
+
+<div class="pn" id="menu-bibliografia" role="tabpanel" aria-labelledby="mt-bibliografia" hidden>
+<style>
+#bibliografia{background:var(--lab)}
+.bg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.bgc{background:var(--bg);border:2px solid var(--ink);border-radius:12px;padding:clamp(16px,2.4vw,26px);min-width:0}
+.bgc h3{margin:0 0 12px;font-size:clamp(22px,2.6vw,28px)}
+.bgc ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.bgc li{border-left:4px solid var(--c-gru);background:var(--lab);border-radius:4px;padding:10px 12px;font-size:15px}
+.bgc li b,.bgc li span{display:block}.bgc li span{color:var(--mute);margin-top:2px}
+.bgc a{color:var(--ink);text-decoration:none;display:block}.bgc a:hover b,.bgc a:focus-visible b{text-decoration:underline}
+@media(max-width:760px){.bg{grid-template-columns:1fr}}
+</style>
+<section class="band" id="bibliografia"><div class="wrap">
+  <h2>Bibliografía y Sitios de Interés</h2>
+  <p class="lead">Libros de referencia del curso y sitios donde consultar métodos, datos espectrales y guías de calidad analítica.</p>
+  <div class="bg">
+    <div class="bgc"><h3>Bibliografía básica</h3><ul>
+<li><b>Skoog, Holler y Crouch. Principios de Análisis Instrumental</b><span>Cengage Learning. Espectrometría atómica, cromatografía y fundamentos de instrumentación.</span></li><li><b>Pistón, M. y otros. Curso de Química Analítica II – Material didáctico</b><span>Área Química Analítica, DEC, Facultad de Química, UdelaR. Edición 2021. ISBN 978-9974-0-0971-4.</span></li><li><b>Harris, D. C. Análisis Químico Cuantitativo</b><span>Reverté. Espectrofotometría, espectrometría atómica y métodos cromatográficos.</span></li><li><b>Miller, J. N. y Miller, J. C. Estadística y Quimiometría para Química Analítica</b><span>Pearson. Calibración, validación y comparación de métodos.</span></li><li><a href="https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_(Harvey)" target="_blank" rel="noopener"><b>Harvey, D. Analytical Chemistry 2.1</b><span>LibreTexts, acceso libre en línea (en inglés). Métodos espectroscópicos, cromatográficos y control de calidad.</span></a></li></ul></div>
+    <div class="bgc"><h3>Sitios de interés</h3><ul>
+<li><a href="https://www.eurachem.org/" target="_blank" rel="noopener"><b>Eurachem</b><span>Guías de validación de métodos («The Fitness for Purpose of Analytical Methods»), incertidumbre y trazabilidad.</span></a></li><li><a href="https://www.bipm.org/en/committees/jc/jcgm" target="_blank" rel="noopener"><b>BIPM · Guías JCGM (GUM y VIM)</b><span>Guía para la expresión de la incertidumbre de medida y vocabulario de metrología.</span></a></li><li><a href="https://www.nist.gov/pml/atomic-spectra-database" target="_blank" rel="noopener"><b>NIST Atomic Spectra Database</b><span>Líneas de emisión y de absorción de los elementos.</span></a></li><li><a href="https://webbook.nist.gov/chemistry/" target="_blank" rel="noopener"><b>NIST Chemistry WebBook</b><span>Datos espectroscópicos de compuestos e índices de retención en cromatografía gaseosa.</span></a></li><li><a href="https://goldbook.iupac.org/" target="_blank" rel="noopener"><b>IUPAC Gold Book</b><span>Compendio de terminología química de la IUPAC.</span></a></li></ul></div>
+  </div>
+</div></section>
+</div>
+
+<div class="pn" id="menu-especiales" role="tabpanel" aria-labelledby="mt-especiales" hidden>
+<style>#especiales .pl li{border-top-color:var(--c-te)}</style>
+<section class="band" id="especiales"><div class="wrap">
+  <h2>Trabajos especiales</h2>
+  <p class="lead">Cada grupo pone a punto y aplica uno de los métodos instrumentales del curso a una muestra real: elige el analito y la matriz, busca y adapta un método de la bibliografía, diagrama el trabajo, lo ejecuta en el laboratorio, lo informa y lo presenta. Ocupa el final del segundo semestre y se defiende en diciembre.</p>
+  <ul class="pl">
+    <li><b>Propuesta y diagramación</b>Búsqueda bibliográfica, elección del método, plan de preparación de patrones y muestras, y lista de materiales y reactivos.</li>
+    <li><b>Ejecución</b>Tres jornadas de laboratorio con la técnica elegida: calibración, análisis de la muestra y controles de calidad.</li>
+    <li><b>Informe</b>Resultados con su incertidumbre y su discusión, frente a la bibliografía o a la especificación del producto.</li>
+    <li><b>Presentación oral</b>Defensa grupal del trabajo, con preguntas individuales.</li>
+  </ul>
+  <h3 style="margin-top:34px">Trabajos de 2026, como referencia</h3>
+  <ul class="pl">
+    <li><b>Emisión atómica en llama (FAES)</b>Sodio y potasio en alimentos y bebidas.</li>
+    <li><b>Absorción atómica en llama (FAAS)</b>Zinc, hierro y manganeso.</li>
+    <li><b>Cromatografía líquida (HPLC)</b>Cafeína y vitamina C.</li>
+    <li><b>Cromatografía gaseosa (GC)</b>Tolueno y ésteres metílicos de ácidos grasos (FAME).</li>
+  </ul>
+</div></section>
+</div>
+
+<footer class="band"><div class="wrap">Química Analítica II · Tecnólogo Químico, Plan 2024 · Sede LATU · Cronograma tipo 2027</div></footer>
+
+<script>
+{
+const W=[
+[1,'Introducción al curso. Calibración instrumental y tratamiento de datos','Teórico-práctico 1: ejercicios de calibración y tratamiento de datos','','e'],
+[2,'Calidad en el laboratorio analítico: ISO/IEC 17025 y trazabilidad','Teórico-práctico 2: ejercicios de calibración y tratamiento de datos','','e'],
+[3,'Calificación de equipos','1. Calificación de equipos (1/2)','','gru'],
+[4,'Validación de métodos analíticos I','1. Calificación de equipos (2/2)','','gru'],
+[5,'Validación de métodos analíticos II','2. Validación de un método analítico (1/2)','','gru'],
+[6,'Incertidumbre de medida','2. Validación de un método analítico (2/2)','','gru'],
+[7,'Fundamentos de la espectrometría atómica','3. Emisión atómica en llama, FAES (1/3)','','gru'],
+[8,'Espectrometría de emisión atómica en llama (FAES)','3. Emisión atómica en llama, FAES (2/3)','','gru'],
+[9,'Espectrometría de absorción atómica en llama (FAAS)','3. Emisión atómica en llama, FAES (3/3)','','gru'],
+[10,'FAAS: interferencias y corrección de fondo','4. Absorción atómica en llama, FAAS (1/3)','','gru'],
+[11,'Horno de grafito y generación de hidruros','4. Absorción atómica en llama, FAAS (2/3)','','gru'],
+[12,'Tratamiento de muestra para análisis elemental','4. Absorción atómica en llama, FAAS (3/3)','','gru'],
+[13,'Introducción al plasma acoplado inductivamente (ICP-OES e ICP-MS)','Ejercicios de validación e incertidumbre','','e'],
+[14,'Ejercicios teóricos','Ejercicios de espectrometría atómica','','e'],
+[15,'Ejercicios teóricos','Semana de recuperación','','rec'],
+[16,'Ejercicios teóricos','Ejercicios integradores del primer semestre','','e'],
+[17,'Fundamentos de la cromatografía','5. Cromatografía líquida, HPLC (1/3)','','gru'],
+[18,'Eficiencia, selectividad y resolución','5. Cromatografía líquida, HPLC (2/3)','','gru'],
+[19,'HPLC: instrumentación, fases y detectores','5. Cromatografía líquida, HPLC (3/3)','','gru'],
+[20,'Cromatografía gaseosa: instrumentación y columnas','6. Cromatografía gaseosa, GC (1/2)','','gru'],
+[21,'GC: detectores y aplicaciones','6. Cromatografía gaseosa, GC (2/2)','','gru'],
+[22,'Introducción a la espectrometría de masas acoplada','Ejercicios de cromatografía','','e'],
+[23,'Ejercicios teóricos','Semana de recuperación','','rec'],
+[24,'Fuentes de información y diagramación de trabajos especiales','Ejercicios integradores del segundo semestre','','e'],
+[25,'Ejercicios teóricos','TE: búsqueda bibliográfica y propuesta','','te'],
+[26,'Ejercicios teóricos','TE: discusión y diagramación','','te'],
+[27,'Ejercicios teóricos','TE: laboratorio (1/3)','','te'],
+[28,'Ejercicios teóricos','TE: laboratorio (2/3)','','te'],
+[29,'Ejercicios teóricos','TE: laboratorio (3/3)','','te'],
+[30,'Ejercicios teóricos','TE: procesamiento de datos e informe','','te'],
+[31,'Ejercicios teóricos','TE: entrega del informe','','te'],
+[32,'Ejercicios teóricos','TE: preparación de la presentación','','te']];
+const U=['Introducción al curso. Calibración instrumental y tratamiento de datos','Calidad en el laboratorio analítico: ISO/IEC 17025 y trazabilidad','Calificación de equipos','Validación de métodos analíticos','Incertidumbre de medida','Fundamentos de la espectrometría atómica','Espectrometría de emisión atómica en llama (FAES)','Espectrometría de absorción atómica (FAAS, horno de grafito, generación de hidruros)','Tratamiento de muestra para análisis elemental','Introducción al plasma acoplado inductivamente (ICP-OES e ICP-MS)','Fundamentos de la cromatografía','Cromatografía líquida de alta resolución (HPLC)','Cromatografía gaseosa (GC)','Introducción a la espectrometría de masas acoplada','Fuentes de información y diagramación de trabajos especiales'];
+/* Módulos prácticos: [semanas, n.º, título, detalle, técnica, tipo] */
+const P=[
+['1–2','','Teórico-prácticos: calibración y tratamiento de datos','Repaso de curvas de calibración, regresión y cifras de mérito','Ejercicios','e'],
+['3–4','1','Calificación de equipos','Etapas de calificación y verificación del desempeño de un equipo','Calidad','gru'],
+['5–6','2','Validación de un método analítico','Linealidad, límites de detección y cuantificación, veracidad y precisión','Calidad','gru'],
+['7–9','3','Emisión atómica en llama','Determinación de metales alcalinos por FAES','FAES','gru'],
+['10–12','4','Absorción atómica en llama','Determinación de metales por FAAS','FAAS','gru'],
+['17–19','5','Cromatografía líquida de alta resolución','Separación y cuantificación por HPLC','HPLC','gru'],
+['20–21','6','Cromatografía gaseosa','Separación y cuantificación por GC','GC','gru'],
+['25–32','','Trabajo especial','Propuesta, diagramación, laboratorio, informe y presentación','Trabajo especial','te']];
+const TL={e:'Ejercicios',ind:'Práctica individual',gru:'Práctica grupal',rec:'Recuperación',rp:'Revisión práctica',te:'Trabajo especial'};
+const $=id=>document.getElementById(id);
+const MES=['ene','feb','mar','abr','may','jun','jul','ago','set','oct','nov','dic'];
+const D0=new Date(2027,2,8);
+const SEQ='w w T w w w w w w P w w w w w w w w P E R w w w w w w w w P w w w w w w w w P Q X L'.split(' ');
+const HOL=[[2027,3,19,'Lunes 19/4: Desembarco de los 33 Orientales'],[2027,4,1,'Sábado 1/5: Día de los Trabajadores'],[2027,4,17,'Lunes 17/5: Batalla de Las Piedras (trasladado)'],[2027,5,19,'Sábado 19/6: Natalicio de Artigas'],[2027,7,25,'Miércoles 25/8: Declaración de la Independencia'],[2027,9,11,'Lunes 11/10: Día de la Diversidad Cultural (trasladado)'],[2027,10,2,'Martes 2/11: Día de los Difuntos']].map(h=>[new Date(h[0],h[1],h[2]),h[3]]);
+const SP={P:['Parciales','p'],E:['Exámenes','x'],R:['Receso','r'],Q:['Recuperación y defensas de trabajos finales','q'],X:['Exámenes','x'],L:['Estudiantes libres. Docentes: cierre de cursos','l']};
+const fd=d=>d.getDate()+' '+MES[d.getMonth()];
+const rango=d=>{const b=new Date(d);b.setDate(d.getDate()+4);return fd(d)+' – '+fd(b)};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tb=$('tcron').tBodies[0];
+const MESL=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Setiembre','Octubre','Noviembre','Diciembre'];
+let mm=-1,wn=0,sem=0;
+tb.innerHTML=SEQ.map((t,i)=>{const d=new Date(D0);d.setDate(D0.getDate()+7*i);let h='';const m=d.getMonth();
+if(t=='w'&&(sem==0||(SEQ[i-1]=='R'))){sem++;h+=`<tr class="mes sm"><td colspan="5">${sem==1?'Primer semestre · desde el 8 de marzo':'Segundo semestre · desde el 2 de agosto'}</td></tr>`;mm=-1}
+if(m!=mm){mm=m;h+=`<tr class="mes"><td colspan="5">${MESL[m]} 2027</td></tr>`}
+if(t=='T')return h+'<tr class="rc"><td colspan="5">22 al 26 de marzo · Semana de Turismo, sin clases</td></tr>';
+if(t!='w'){const x=SP[t];return h+`<tr class="sp sp-${x[1]}"><td class="sem">·</td><td class="fch">${rango(d)}</td><td colspan="3">${x[0]}</td></tr>`}
+const w=W[wn++],e=new Date(d);e.setDate(d.getDate()+6);const fe=HOL.filter(x=>x[0]>=d&&x[0]<e).map(x=>'<span class="fer">'+x[1]+'</span>').join('');
+return h+`<tr class="t-${w[4]}"><td class="sem">${w[0]}</td><td class="fch">${rango(d)}${fe}</td><td>${esc(w[1])}</td><td>${esc(w[2])}</td><td><span class="pill">${esc(w[3]||TL[w[4]])}</span></td></tr>`}).join('');
+$('uni').innerHTML=U.map(u=>`<li>${esc(u)}</li>`).join('');
+const nMod=P.filter(p=>p[1]).length;
+$('h-cont').textContent=`Contenidos: ${U.length} unidades teóricas y ${nMod} módulos prácticos`;
+const TG={e:['e','Ejercicios'],gru:['g','Grupal'],te:['i','Trabajo especial']};
+$('tprac').tBodies[0].innerHTML=P.map(p=>`<tr><td class="n">${esc(p[1])}</td><td>${esc(p[2])}</td><td><span class="tag ${TG[p[5]][0]}">${TG[p[5]][1]}</span></td></tr>`).join('');
+$('tpt').innerHTML=P.map(p=>`<tr class="t-${p[5]}${p[1]?'':' pe'}"><td class="sw">${p[0]}</td><td class="pn2">${esc(p[1])}</td><td><b>${esc(p[2])}</b><span class="sub">${esc(p[3])}</span></td><td>${esc(p[4])}</td><td><span class="pill">${TL[p[5]]}</span></td></tr>`).join('');
+/* Tarjetas del teórico, por bloque */
+const B=[
+['kg','Introducción · Calibración instrumental y tratamiento de datos','Repaso de lo visto en Química Analítica I que sostiene todo el curso: la señal analítica, el diseño y la evaluación de una curva de calibración, la regresión por mínimos cuadrados y sus residuos, la interpolación con su incertidumbre, y las cifras de mérito de un método instrumental.'],
+['k1','Bloque 1 · Calidad en el laboratorio analítico','Qué exige la norma ISO/IEC 17025 a un laboratorio de ensayo y cómo se asegura la trazabilidad metrológica de un resultado; las etapas de calificación de un equipo y la verificación de su desempeño; la validación de un método (selectividad, linealidad, límites de detección y de cuantificación, veracidad, precisión y robustez); y la estimación de la incertidumbre de medida con un presupuesto de incertidumbre.'],
+['k2','Bloque 2 · Espectrometría atómica','Cómo se atomiza una muestra y por qué los átomos emiten y absorben líneas de longitud de onda definida; la instrumentación de la emisión atómica en llama (FAES) y de la absorción atómica (FAAS), con sus fuentes, atomizadores y detectores; las interferencias y su corrección; el horno de grafito y la generación de hidruros; la preparación de muestras para el análisis elemental; y una introducción al plasma acoplado inductivamente (ICP-OES e ICP-MS).'],
+['k4','Bloque 3 · Técnicas cromatográficas','Qué separa una columna y cómo se describe una separación con la retención, la eficiencia, la selectividad y la resolución; la cromatografía líquida de alta resolución (HPLC), con sus bombas, inyectores, fases estacionarias y móviles y detectores; la cromatografía gaseosa (GC), con sus columnas, el programa de temperatura y los detectores; y una introducción a la espectrometría de masas acoplada a la cromatografía.'],
+['k3','Cierre · Fuentes de información y trabajos especiales','Dónde buscar un método normalizado o publicado y cómo evaluarlo; cómo se adapta a la matriz y a los equipos disponibles; y cómo se diagrama el trabajo especial, desde la propuesta hasta la lista de patrones, muestras y controles de calidad.']];
+$('temas-teoricos').innerHTML=B.map(b=>`<div class="dkcard ${b[0]}"><div><h3>${esc(b[1])}</h3><p>${esc(b[2])}</p></div><span class="sub2">Clase en preparación</span></div>`).join('');
+const H=document.documentElement;
+const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+const put=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const isDark=()=>H.dataset.theme?H.dataset.theme=='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+const syncBtns=()=>{$('bdark').setAttribute('aria-pressed',isDark());$('bdark').querySelector('.lb').textContent=isDark()?'Modo claro':'Modo oscuro';$('bproj').setAttribute('aria-pressed',H.classList.contains('proj'))};
+const st=get('qa2-tema');if(st)H.dataset.theme=st;
+if(get('qa2-proy')=='1')H.classList.add('proj');
+syncBtns();
+new MutationObserver(syncBtns).observe(H,{attributes:true,attributeFilter:['data-theme','class']});
+$('bdark').addEventListener('click',()=>{const t=isDark()?'light':'dark';H.dataset.theme=t;put('qa2-tema',t)});
+$('bproj').addEventListener('click',()=>{const on=H.classList.toggle('proj');put('qa2-proy',on?'1':'0');try{if(on&&!document.fullscreenElement&&H.requestFullscreen)H.requestFullscreen().catch(()=>{});else if(!on&&document.fullscreenElement)document.exitFullscreen().catch(()=>{})}catch(e){}});
+document.addEventListener('keydown',e=>{if(e.key=='Escape'&&H.classList.contains('proj')&&!document.fullscreenElement){H.classList.remove('proj');put('qa2-proy','0')}});
+const PS=['p1','p2','p3','p4'],MS=['m1','m2','m3','m4','m5','m6'],ids=[...PS,...MS,'te'];
+const EX={p1:7.5,p2:6,p3:8,p4:6.5,m1:9,m2:8.5,m3:9.5,m4:10,m5:8,m6:9,te:9};
+const val=id=>{const v=parseFloat($(id).value);return isNaN(v)?null:Math.max(0,Math.min(12,v))};
+const avg=a=>{a=a.filter(x=>x!==null);return a.length?a.reduce((s,x)=>s+x,0)/a.length:null};
+const f1=x=>x===null?'–':x.toFixed(2).replace('.',',');
+const row=(l,v,ok)=>`<li><span>${l}</span><span class="${ok===null?'':ok?'ok':'no'}">${v}</span></li>`;
+const calc=()=>{
+  const NT=avg(PS.map(val)),NL=avg(MS.map(val)),TE=val('te');
+  const all=NT!==null&&NL!==null&&TE!==null;
+  const NF=all?.4*NT+.4*NL+.2*TE:null;
+  const ge=(x,m)=>x===null?null:x>=m-1e-9;
+  $('nf').textContent=f1(NF);
+  const okC=all&&NF>=7-1e-9&&NT>=5&&NL>=6&&TE>=6;
+  const pE=NL!==null&&TE!==null?.67*NL+.33*TE:null;
+  const okP=!okC&&pE!==null&&pE>=7-1e-9&&NL>=6&&TE>=6&&NT!==null&&NT>=3;
+  const est=!all?'pend':okC?(NF>=12-1e-9?'oro':NF>=10-1e-9?'top':'ok'):okP?'prac':'no';
+  const res=$('nf').closest('.res');res.classList.remove('s-no','s-prac','s-ok','s-top','s-oro');if(est!='pend')res.classList.add('s-'+est);
+  const em={oro:'🥇',top:'🤩',ok:'😄',prac:'🙂',no:'😭',pend:''}[est];if($('emo').textContent!==em){$('emo').textContent=em;const e=$('emo');e.style.animation='none';void e.offsetWidth;e.style.animation=''}
+  $('verd').textContent=!all?'Faltan notas para calcular la nota final':okC?(NF>=12-1e-9?'¡Nota máxima! Aprobás el curso con 12':NF>=10-1e-9?'Aprobás el curso con 10 o más':'Aprobás el curso'):okP?'No aprobás el curso, pero podés aprobar la parte experimental':(pE!==null&&pE>=7-1e-9&&NL>=6&&TE>=6&&NT<3)?'No aprobás el curso ni la parte experimental: el promedio de parciales es menor a 3':'No aprobás el curso ni la parte experimental';
+  $('chk').innerHTML=row('NT (promedio parciales)',f1(NT),ge(NT,5))+row('NL (promedio módulos)',f1(NL),ge(NL,6))+row('NTE (trabajo especial)',f1(TE),ge(TE,6))+row('NF ≥ 7',f1(NF),ge(NF,7))+row('0,67·NL + 0,33·NTE ≥ 7',f1(pE),ge(pE,7));
+  put('qa2-notas',JSON.stringify(Object.fromEntries(ids.map(i=>[i,$(i).value]))));
+};
+const fill=o=>{ids.forEach(i=>$(i).value=o[i]??'');calc()};
+let saved=null;try{saved=JSON.parse(get('qa2-notas'))}catch(e){}
+fill(saved&&ids.some(i=>saved[i]!=='' && saved[i]!=null)?saved:EX);
+$('f').addEventListener('input',calc);
+$('f').addEventListener('submit',e=>e.preventDefault());
+const estado=o=>{const a=k=>k.reduce((t,x)=>t+o[x],0)/k.length;const NT=a(PS),NL=a(MS),TE=o.te,NF=.4*NT+.4*NL+.2*TE;
+  if(NF>=7-1e-9&&NT>=5&&NL>=6&&TE>=6)return NF>=12-1e-9?'oro':NF>=10-1e-9?'top':'ok';return(.67*NL+.33*TE>=7-1e-9&&NL>=6&&TE>=6&&NT>=3)?'prac':'no'};
+const RANGO={top:[[9,12],[9.5,12]],ok:[[5,10],[6,10]],prac:[[1,6.5],[7,12]],no:[[0,8],[2,9]]};
+const al=([a,b])=>Math.round((a+Math.random()*(b-a))*2)/2;
+let ult='';
+const azar=()=>{const ops=['oro','top','top','ok','ok','prac','prac','no','no'].filter(x=>x!==ult);const t=ops[Math.floor(Math.random()*ops.length)];ult=t;
+  if(t=='oro')return Object.fromEntries(ids.map(i=>[i,12]));
+  const [rt,rl]=RANGO[t];
+  for(let k=0;k<2000;k++){const o={te:al(rl)};PS.forEach(i=>o[i]=al(rt));MS.forEach(i=>o[i]=al(rl));if(estado(o)==t)return o}
+  return EX};
+$('ex').addEventListener('click',()=>fill(azar()));
+$('clr').addEventListener('click',()=>fill({}));
+}
+
+/* Menús principales: cada menú es un panel; los enlaces internos (#curso, #pautas…) abren el panel que los contiene */
+{
+const MS=['generalidades','teorico','practico','especiales','herramientas','bibliografia'];
+const nav=document.querySelector('nav.mm');
+const show=(m,id)=>{
+  MS.forEach(k=>{const on=k==m;document.getElementById('menu-'+k).hidden=!on;const t=document.getElementById('mt-'+k);t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1});
+  document.getElementById('sublk').hidden=m!='generalidades';
+  const el=id&&document.getElementById(id);
+  if(el&&!el.id.startsWith('menu-'))el.scrollIntoView();else if(id&&id.startsWith('menu-'))window.scrollTo(0,nav.offsetTop>0?nav.offsetTop:0);
+};
+const route=()=>{
+  const h=decodeURIComponent(location.hash.slice(1));
+  if(h.startsWith('menu-')&&MS.includes(h.slice(5)))return show(h.slice(5),h);
+  const el=h&&document.getElementById(h),pn=el&&el.closest('.pn');
+  if(pn)return show(pn.id.slice(5),h);
+  show('generalidades','');
+};
+window.addEventListener('hashchange',route);
+nav.querySelector('.lk').addEventListener('keydown',e=>{const i=MS.indexOf(nav.querySelector('[aria-selected=true]').dataset.m);let n=-1;if(e.key=='ArrowRight')n=(i+1)%MS.length;else if(e.key=='ArrowLeft')n=(i+MS.length-1)%MS.length;if(n>=0){e.preventDefault();location.hash='menu-'+MS[n];document.getElementById('mt-'+MS[n]).focus()}});
+route();
+}
+</script>
+<script>(function(){let n=0;const go=()=>{if(window.MathJax&&MathJax.typesetPromise)MathJax.typesetPromise([document.getElementById('evaluacion')]).catch(()=>{});else if(n++<80)setTimeout(go,250)};go()})();</script>
+</body>
+</html>
