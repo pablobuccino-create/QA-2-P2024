@@ -1,8 +1,7 @@
 /* Visor de clases teóricas · Química Analítica II
-   ESTÉTICA tomada de la lámina de referencia: azul pizarra oscuro, franja turquesa, fondo blanco,
-   títulos en mayúsculas espaciadas, texto del cuerpo en una sans legible, fotos de bordes rectos,
-   paneles oscuros para lo destacado.
-   TIPOS Montserrat (títulos) + Inter (cuerpo y figuras) */
+   ESTÉTICA tomada de la plantilla del Teórico 10 (la elegida para todas las clases):
+   banda superior en degradé verde azulado con el título en blanco, filete blanco con sombra,
+   fondo beige en degradé radial, viñetas cuadradas azules, letra Calibri (Carlito como reemplazo). */
 .dks{--nv:#26303f;--nv2:#2f3a4d;--tq:#17a3b1;--tq2:#5fd0da;--tqbg:#e3f5f7;--ink2:#1d2433;--gr:#5d6575;--ln:#d9dde5;--pg:#ffffff;--soft:#f3f5f8}
 .dk{position:fixed;inset:0;z-index:1000;background:#0f131a;display:flex;flex-direction:column}.dk[hidden]{display:none}
 .dkw{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
@@ -117,3 +116,53 @@ body.dko{overflow:hidden}
 .dks .call.tex b{color:#141a26}
 /* títulos con negrita del original: mismo color que el título */
 .dks .st b,.dks .st i{color:inherit;font-style:normal}
+
+/* ===== Plantilla del Teórico 10 ===== */
+.dks{--nv:#1f6f84;--nv2:#185161;--tq:#2889a3;--tq2:#bfe3ec;--tqbg:#e3f0f2;--ink2:#141414;--gr:#6f6b5a;--ln:#c4bea4;--pg:#eeead8;--soft:#f6f3e7;--bu:#4f81bd;--b2:#c0504d;--b3:#9bbb59;
+  font-family:Calibri,Carlito,'Segoe UI',Arial,sans-serif;font-size:2.15cqw;color:#141414;
+  background:radial-gradient(ellipse 80% 90% at 50% 38%,#f3efdf 0%,#efebd9 40%,#ddd9c3 100%)}
+.dks .hd{background:linear-gradient(135deg,#185161 0%,#217288 55%,#2889a3 100%);padding:1.1cqw 4.6cqw;min-height:8.6cqw;align-items:center}
+.dks .st{font:400 3.7cqw/1.08 Calibri,Carlito,'Segoe UI',sans-serif;letter-spacing:0;color:#fff;text-shadow:.12cqw .12cqw .22cqw rgba(0,0,0,.4)}
+.dks .stripe{height:.36cqw;background:#fff;box-shadow:0 .14cqw .28cqw rgba(0,0,0,.45);position:relative;z-index:1}
+.dks .sf{font:400 1.1cqw Calibri,Carlito,sans-serif;letter-spacing:0;text-transform:none;color:#76725f;border-top:0;padding:.6cqw 4.6cqw .9cqw}
+.dks .sf b{color:#76725f;font-weight:400}
+.dks b{color:inherit}
+.dks ul.ul>li::before{background:var(--bu);width:.85cqw;height:.85cqw;top:.86em}
+.dks ul.ul ul.ul>li::before,.dks .ul.l1>li::before{background:var(--b2);border:0;width:.7cqw;height:.7cqw}
+.dks .ul.l2>li::before{background:var(--b3);border:0}
+.dks ol.ul>li::before{font:700 1em Calibri,Carlito,sans-serif;color:var(--bu)}
+.dks u{text-decoration-color:currentColor;text-decoration-thickness:.07em}
+.dks .call{background:rgba(255,255,255,.6);color:#141414;border:.12cqw solid #8fbfcb;border-left:.6cqw solid var(--nv)}
+.dks .call b{color:#141414}.dks .call ul.ul>li::before{background:var(--bu)}
+.dks .call.tex{border-left-width:.12cqw}
+.dks .fig.crop{background:transparent}
+.dks .tbl th,.dks .tbl td{border-color:#b9b399}
+.dks .tbl th{background:var(--nv);color:#fff}
+.dks .tbl td{background:rgba(255,255,255,.65)}.dks .tbl tr:nth-child(even) td{background:var(--soft)}
+.dks .sa .sn{background:linear-gradient(135deg,#185161,#2889a3);border-bottom:0;font-weight:600}
+.dks .sa .sb2{background:rgba(255,255,255,.6)}.dks .sa .sb2>li::before{background:var(--bu)}
+.dks .sa .sar{color:var(--tq);font:700 3cqw Calibri,Carlito,sans-serif}
+.dks .sa.tree li::before,.dks .sa.tree ul ul::before{border-left-color:var(--tq)}.dks .sa.tree li::after{border-top-color:var(--tq)}
+.dks .sa.tree ul ul .sn{background:#2f8aa0}.dks .sa.tree ul ul ul .sn{background:#fff;color:#141414;border:.12cqw solid var(--tq)}
+/* portada como la del Teórico 10 */
+.dks .sl.cv{background:none;color:#141414;padding:0;align-items:stretch;justify-content:flex-start;text-align:left}
+.dks .cv .cvt{height:74%;background:linear-gradient(135deg,#185161 0%,#217288 55%,#2889a3 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:0 8cqw 2.6cqw}
+.dks .cv .cvl{height:.45cqw;background:#fff;box-shadow:0 .14cqw .3cqw rgba(0,0,0,.45);position:relative;z-index:1}
+.dks .cv .ins{font:400 1.9cqw/1.3 Calibri,Carlito,sans-serif;letter-spacing:0;text-transform:none;color:#fff;margin:0 0 .6cqw}
+.dks .cv h1{font:400 4.6cqw/1.1 Calibri,Carlito,sans-serif;letter-spacing:0;text-transform:none;color:#fff;margin:0;text-shadow:.12cqw .12cqw .22cqw rgba(0,0,0,.4);text-wrap:balance}
+.dks .cv .cvb{flex:1;display:flex;flex-direction:column;align-items:flex-end;justify-content:center;padding:0 8cqw;text-align:right}
+.dks .cv .by{font:600 1.75cqw/1.3 Calibri,Carlito,sans-serif;letter-spacing:0;text-transform:none;color:#141414;margin:0}
+.dks .cv .sub{font:400 1.6cqw/1.3 Calibri,Carlito,sans-serif;letter-spacing:0;text-transform:none;color:#141414;margin:0}
+.dks .cv .bar{display:none}
+.dks .cv .num{right:auto;left:8cqw;bottom:2cqw;font:400 1.1cqw Calibri,Carlito,sans-serif;letter-spacing:0;color:#76725f}
+/* separadores */
+.dks .sl.sec .st{font-size:5cqw}
+/* autoevaluación */
+.dks .qn{font:700 1.5cqw Calibri,Carlito,sans-serif;letter-spacing:.04em;color:var(--nv);text-transform:none}
+.dks .q{font-size:2.3cqw;color:#141414}
+.dks .opt{font-size:2cqw;color:#141414;background:rgba(255,255,255,.75);border-color:#b9b399}
+.dks .opt:hover:not(:disabled){border-color:var(--tq);background:#fff}
+.dks .opt b{background:var(--nv);font:700 1.6cqw Calibri,Carlito,sans-serif}
+.dks .xp{background:rgba(255,255,255,.75);color:#141414;border-top:0;border-left:.6cqw solid var(--nv)}
+.dks .xp .rs2{font:700 1em Calibri,Carlito,sans-serif;color:var(--nv)}
+.dki{background:#f3efdf}.dki h3{font:400 2.9cqw Calibri,Carlito,sans-serif;letter-spacing:0;color:var(--nv)}.dki b{color:var(--nv)}

@@ -27,7 +27,7 @@ const fit=()=>{if(dk.hidden||!S.length)return;const s=S[n],sb=sl.querySelector('
 window.addEventListener('resize',fit);
 
 const coverHTML=(s,i)=>{const subs=(s.subs||[]);
-  return `<div class="sl cv"><p class="ins">${subs[0]||''}</p><h1>${s.t}</h1>${s.ftr?`<p class="by">${s.ftr}</p>`:''}${subs.slice(1).map(x=>`<p class="sub">${x}</p>`).join('')}<div class="bar"></div><span class="num">${i+1} / ${S.length}</span></div>`};
+  return `<div class="sl cv"><div class="cvt"><p class="ins">${subs[0]||''}</p><h1>${s.t}</h1></div><div class="cvl"></div><div class="cvb">${s.ftr?`<p class="by">${s.ftr}</p>`:''}${subs.slice(1).map(x=>`<p class="sub">${x}</p>`).join('')}</div><span class="num">${i+1} / ${S.length}</span></div>`};
 /* las opciones se muestran en un orden fijo pero distinto en cada pregunta */
 const quizHTML=(q,j,tot)=>{const L=q.o.length,r=(j*3+1+(K||'').length)%L,ord=q.o.map((_,i)=>(i+r)%L);
   return `<p class="qn">Pregunta ${j+1} de ${tot}</p><p class="q">${q.q}</p><div class="opts">${ord.map((i,p)=>`<button type="button" class="opt" data-ok="${i==q.ok?1:0}"><b>${'ABCDE'[p]}</b><span>${q.o[i]}</span></button>`).join('')}</div><div class="xp"><span class="rs2"></span>${q.xp}</div>`};
