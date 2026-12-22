@@ -179,6 +179,7 @@ nav.mm a[aria-selected=true]{background:var(--bs);border-color:var(--ink);box-sh
 #tcron thead th{background:var(--ink);color:var(--bg);font-size:14px;font-weight:600;padding-block:12px}
 #tcron tbody tr:nth-child(even of :not(.mes,.rc)) td{background:color-mix(in srgb,var(--lab) 70%,var(--bg))}
 #tcron .sem{width:4.2em;text-align:center;font-family:Archivo,sans-serif;font-size:20px;font-weight:800;border-left:6px solid var(--k,var(--lab2))}
+#tcron .pp{width:4.5em;text-align:center}#tcron td.pp .pill{background:var(--ink);color:var(--bg)}
 #tcron .fch{width:9.5em;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mute)}
 #tcron tbody tr.mes td{background:var(--lab);font-family:Archivo,sans-serif;font-weight:700;font-size:13px;letter-spacing:.02em;color:var(--ink);padding-block:6px;border-left:0}
 #tcron tbody tr.rc td{background:var(--c-rec);color:#3a3000;font-weight:600;text-align:center}
@@ -193,11 +194,11 @@ nav.mm a[aria-selected=true]{background:var(--bs);border-color:var(--ink);box-sh
 @media(max-width:600px){.cr{border-width:1.5px}#tcron{font-size:14px}#tcron tr:not(.mes):not(.rc){border-left:6px solid var(--k);border-bottom:1px solid var(--lab2);padding:8px 10px}#tcron td,#tcron .sem,#tcron .fch{border:0;padding:3px 0;width:auto;text-align:right;white-space:normal;background:none!important}#tcron .sem{font-size:17px}#tcron .mes,#tcron .rc{display:block}#tcron .mes td,#tcron .rc td{display:block;padding:8px 10px;text-align:left}#tcron .mes td::before,#tcron .rc td::before{content:none}#tcron tbody tr.rc td{background:var(--c-rec)!important}#tcron tbody tr.mes td{background:var(--lab)!important}}
 </style>
 <section class="band" id="cronograma"><div class="wrap">
-  <h2>Cronograma: 38 semanas, del 8 de marzo al 26 de noviembre de 2027</h2>
-  <p class="lead">El curso es anual. En el primer semestre se ven la calidad en el laboratorio, el muestreo y tratamiento de muestra y la espectrometría atómica; en el segundo, la potenciometría, los métodos separativos, la cromatografía, la humedad por Karl Fischer y la automatización. Hay cuatro semanas de parciales, de dos semanas cada una, y una semana de recuperación de prácticas por semestre. El trabajo especial se diagrama en la semana 32, ocupa el laboratorio en las semanas 33 a 35 y se presenta en la 36.</p>
-  <div class="scroll cr"><table class="stack" id="tcron"><thead><tr><th>Semana</th><th>Fechas</th><th>Teórico</th><th>Práctico</th><th>Modalidad</th></tr></thead><tbody></tbody></table></div>
+  <h2>Cronograma del práctico: 40 semanas, del 8 de marzo al 10 de diciembre de 2027</h2>
+  <p class="lead">El curso es anual. Cada semestre tiene 13 semanas de prácticas y dos semanas de parciales a mitad y al final; en el primero hay además Turismo, dos semanas de exámenes y receso. Las semanas marcadas <b>PP</b> llevan prueba práctica. El trabajo especial se discute y diagrama en la semana 9 del segundo semestre, ocupa el laboratorio de la 10 a la 13 y cierra con la presentación y entrega de informes.</p>
+  <div class="scroll cr"><table class="stack" id="tcron"><thead><tr><th>Semana</th><th>Fechas</th><th>Práctico</th><th class="pp">PP</th></tr></thead><tbody></tbody></table></div>
   <div class="des"><table><thead><tr><th colspan="2">Fechas para desistir de cursos</th></tr></thead><tbody><tr><td>Primer semestre</td><td>12/4 a 15/4</td></tr><tr><td>Segundo semestre</td><td>30/8 a 3/9</td></tr></tbody></table></div>
-  <p class="note">Secuencia del cronograma presentado en el Teórico 1 (2025), llevada a 2027: empieza el 8 de marzo y la Semana de Turismo pasa a la semana 3 (22 al 26 de marzo de 2027). Las fechas de parciales, exámenes, receso y desistimiento quedan sujetas al calendario oficial 2027. Feriados de 2027 marcados en rosado: los trasladados al lunes están indicados.</p>
+  <p class="note">Secuencia del cronograma del práctico 2026, llevada a 2027 en semanas seguidas desde el 8 de marzo. La Semana de Turismo 2027 es del 22 al 26 de marzo, por eso aparece como tercera semana. Las fechas de parciales, exámenes, receso y desistimiento quedan sujetas al calendario oficial 2027. Feriados de 2027 marcados en rosado: los trasladados al lunes están indicados.</p>
 </div></section>
 
 <style>
@@ -425,7 +426,7 @@ button:hover{background:var(--ink);color:var(--bg)}button:focus-visible{outline:
   <p class="lead">Cada grupo pone a punto y aplica uno de los métodos instrumentales del curso a una muestra real: elige el analito y la matriz, busca y adapta un método de la bibliografía, diagrama el trabajo, lo ejecuta en el laboratorio, lo informa y lo presenta. Ocupa el final del segundo semestre y se defiende en diciembre.</p>
   <ul class="pl">
     <li><b>Propuesta y diagramación</b>Búsqueda bibliográfica, elección del método, plan de preparación de patrones y muestras, y lista de materiales y reactivos.</li>
-    <li><b>Ejecución</b>Tres jornadas de laboratorio con la técnica elegida: calibración, análisis de la muestra y controles de calidad.</li>
+    <li><b>Ejecución</b>Cuatro semanas de laboratorio con la técnica elegida: calibración, análisis de la muestra y controles de calidad.</li>
     <li><b>Informe</b>Resultados con su incertidumbre y su discusión, frente a la bibliografía o a la especificación del producto.</li>
     <li><b>Presentación oral</b>Defensa grupal del trabajo, con preguntas individuales.</li>
   </ul>
@@ -445,58 +446,60 @@ button:hover{background:var(--ink);color:var(--bg)}button:focus-visible{outline:
 <script src="clases/teoricos.js?v=20261218a"></script>
 <script>
 {
-/* Cronograma del Teórico 1, llevado a 2027 (38 semanas desde el 8 de marzo). c: clase [teórico, práctico, tipo]; T turismo; P parciales; E exámenes; R receso */
+/* Cronograma del práctico 2026 (planilla del docente), llevado a 2027: 40 semanas seguidas desde el 8 de marzo.
+   [tipo, semana en el semestre, práctica, PP]; tipos: c clase (e ejercicios, gru práctica, rec recuperación, te trabajo especial), T turismo, P parciales, E exámenes, R receso */
+const AA='Cuantificación Al-Mg en antiácido según USP',COL='Características de desempeño - Determinación de colorantes por espectrometría',HP='HPLC - Paracetamol y cafeína en comprimidos',GC='GC - Limoneno en aceite esencial con tolueno como estándar interno';
 const R=[
-['c','Introducción al curso - Aseguramiento de la Calidad Analítica','Repaso de conceptos','e'],
-['c','Aseguramiento de la Calidad Analítica - BPL','Repaso de estadística básica aplicada a la QA','e'],
+['e','1','Repaso de conceptos QA I - Estadística aplicada a la QA'],
+['e','2','Ejercicios de estadística aplicada a la QA'],
 ['T'],
-['c','Calificación de equipos e instrumentos','Calificación de equipos - Balanza analítica','gru'],
-['c','Validación de procesos analíticos','Calificación de equipos - Espectrofotómetro','gru'],
-['c','Validación de procesos analíticos','Validación de un método espectrofotométrico','gru'],
-['c','Ejercicios de aplicación del tema','Validación de un método espectrofotométrico','gru'],
-['P',''],['P','Temas para el parcial: BPL - Calificación - Validación'],
-['c','Muestreo y tratamiento de muestra I','Al y Mg en antiácido','gru'],
-['c','Muestreo y tratamiento de muestra II','Al y Mg en antiácido','gru'],
-['c','Muestreo y tratamiento de muestra III','Al y Mg en antiácido','gru'],
-['c','Espectrometría atómica I','Práctica de emisión atómica','gru'],
-['c','Espectrometría atómica II','Práctica de emisión atómica','gru'],
-['c','Técnicas potenciométricas','Práctica de emisión atómica','gru'],
-['c','Ejercicios de aplicación del tema','Recuperación de prácticas - Consulta','rec'],
-['P',''],['P','Temas para el parcial: Muestreo, tratamiento de muestra, espectrometría atómica'],
-['E'],['E'],['R'],
-['c','Introducción a los métodos separativos','Práctica de potenciometría','gru'],
-['c','Introducción a la cromatografía','Práctica de potenciometría','gru'],
-['c','HPLC','Práctica de HPLC','gru'],
-['c','HPLC II','Práctica de HPLC','gru'],
-['c','GC','Práctica de HPLC','gru'],
-['c','Ejemplos de aplicaciones cromatográficas','Práctica de GC','gru'],
-['c','Ejercicios de aplicación del tema','Práctica de GC','gru'],
-['P',''],['P','Temas para el parcial: Potenciometría, métodos separativos, introducción a la cromatografía'],
-['c','Coordinación de trabajos especiales','Recuperación de prácticas','rec'],
-['c','Determinación de humedad - Karl Fischer','TE: discusión y diagramación','te'],
-['c','Automatización en química analítica','TE: laboratorio','te'],
-['c','Estudio de casos integradores','TE: laboratorio','te'],
-['c','Estudio de casos integradores','TE: laboratorio','te'],
-['c','Ejercicios de aplicación del tema','Presentación de TE y entrega de informes','te'],
-['P',''],['P','Temas para el parcial: HPLC, GC, automatización, humedad']];
+['gru','3',AA],
+['gru','4',AA],
+['gru','5',AA,1],
+['gru','6','Calificación de equipos - Espectrofotómetro'],
+['gru','7','Calificación de equipos - Balanza analítica'],
+['P'],['P'],
+['gru','8',COL],
+['gru','9',COL,1],
+['gru','10','Emisión atómica - Cuantificación de Na en vino - Diagramación'],
+['gru','11','Emisión atómica - Cuantificación de Na en vino - Matrix matching'],
+['gru','12','Emisión atómica - Cuantificación de Na en vino - Adiciones estándar'],
+['gru','13','Absorción atómica - Cuantificación de Zn en suelo - Diagramación e instrumentos'],
+['P'],['P'],['E'],['E'],['R'],
+['gru','1','Absorción atómica - Cuantificación de Zn en suelo - Medidas CC, secado de muestra'],
+['gru','2','Absorción atómica - Cuantificación de Zn en suelo - Medidas de muestra',1],
+['gru','3',HP+' - Diagramación'],
+['gru','4',HP],
+['gru','5',HP],
+['gru','6',GC],
+['gru','7',GC,1],
+['R'],['P'],['P'],
+['rec','8','Recuperación de prácticas'],
+['te','9','TE - Discusión y diagramación'],
+['te','10','TE - Laboratorio'],
+['te','11','TE - Laboratorio'],
+['te','12','TE - Laboratorio'],
+['te','13','TE - Laboratorio'],
+['P'],['P'],
+['te','–','Presentación y entrega de informes']];
 const U=[
 ['Módulo I: Calidad en el Laboratorio',['Aseguramiento de la calidad analítica: BPL, acreditación, certificación','Equipamiento: definiciones, calibración, verificación, mantenimiento y calificación','Validación de métodos analíticos: definiciones, parámetros de desempeño, herramientas estadísticas']],
 ['Módulo II: Muestreo y Tratamiento de Muestra',['Muestras analíticas y muestreo: definiciones, toma de muestra, instrumentos de muestreo, muestra bruta y disminución del tamaño de partícula, estadística','Tratamiento de muestras: disolución, disgregación, fusión; técnicas por vía húmeda y seca, eliminación de materia orgánica; sistemas abiertos y cerrados; tratamientos modernos']],
 ['Módulo III: Técnicas Instrumentales',['Espectrometría atómica: absorción atómica, emisión atómica, técnicas especiales','Técnicas potenciométricas: definiciones, tipos de electrodos, electrodos de ion selectivo']],
 ['Módulo IV: Métodos Separativos',['Extracción líquido-líquido, continua y SPE','Introducción y teoría de las técnicas cromatográficas','Cromatografía líquida de alta performance (HPLC)','Cromatografía gaseosa (GC)']],
 ['Módulo V: Miscelánea',['Humedad en muestras analíticas: métodos de determinación, Karl Fischer','Tendencias modernas: automatización en química analítica']]];
-/* Prácticas: [semanas, n.º, título, detalle, técnica, tipo] */
+/* Prácticas según el cronograma del práctico: [semanas (semestre · semanas), n.º, título, detalle, técnica, tipo] */
 const P=[
-['1–2','','Repaso de conceptos y de estadística básica aplicada a la QA','Ejercicios','Ejercicios','e'],
-['4–5','1','Calificación de equipos','Balanza analítica y espectrofotómetro','Calidad','gru'],
-['6–7','2','Validación de un método espectrofotométrico','','Calidad','gru'],
-['10–12','3','Determinación de aluminio y magnesio en una suspensión de antiácido','Por complejometría','Complejometría','gru'],
-['13–15','4','Determinación del contenido de metales alcalinos en solución','Por espectrometría de emisión atómica','Emisión atómica','gru'],
-['22–23','5','Determinación de fluoruro en enjuague bucal','Por potenciometría (electrodo ion selectivo)','Potenciometría','gru'],
-['24–26','6','Determinación de cafeína en una bebida energizante','Por HPLC','HPLC','gru'],
-['27–28','7','Determinación de limoneno en aceite esencial de limón','Por cromatografía gaseosa','GC','gru'],
-['16 y 31','','Recuperación de prácticas','','Recuperación','rec'],
-['32–36','','Trabajo especial','Diagramación previa, ejecución, informe final y presentación oral','Trabajo especial','te']];
+['1.º · 1–2','','Repaso de conceptos de QA I y estadística aplicada a la QA','Ejercicios','Ejercicios','e'],
+['1.º · 3–5','1','Cuantificación de aluminio y magnesio en antiácido','Según USP · prueba práctica en la semana 5','Complejometría','gru'],
+['1.º · 6–7','2','Calificación de equipos','Espectrofotómetro y balanza analítica','Calidad','gru'],
+['1.º · 8–9','3','Características de desempeño: determinación de colorantes','Por espectrometría · prueba práctica en la semana 9','Espectrometría','gru'],
+['1.º · 10–12','4','Cuantificación de sodio en vino','Diagramación, matrix matching y adiciones estándar','Emisión atómica','gru'],
+['1.º · 13<br>2.º · 1–2','5','Cuantificación de zinc en suelo','Diagramación e instrumentos, medidas de la curva de calibración, secado y medida de la muestra · prueba práctica en la semana 2','Absorción atómica','gru'],
+['2.º · 3–5','6','Paracetamol y cafeína en comprimidos','Diagramación y análisis','HPLC','gru'],
+['2.º · 6–7','7','Limoneno en aceite esencial','Con tolueno como estándar interno · prueba práctica en la semana 7','GC','gru'],
+['2.º · 8','','Recuperación de prácticas','','Recuperación','rec'],
+['2.º · 9–13','','Trabajo especial','Discusión y diagramación, cuatro semanas de laboratorio, y presentación y entrega de informes en diciembre','Trabajo especial','te']];
 const TL={e:'Ejercicios',ind:'Práctica individual',gru:'Práctica grupal',rec:'Recuperación',rp:'Revisión práctica',te:'Trabajo especial'};
 const $=id=>document.getElementById(id);
 const MES=['ene','feb','mar','abr','may','jun','jul','ago','set','oct','nov','dic'];
@@ -510,12 +513,12 @@ const tb=$('tcron').tBodies[0];
 const MESL=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Setiembre','Octubre','Noviembre','Diciembre'];
 let mm=-1;
 tb.innerHTML=R.map((w,i)=>{const d=new Date(D0);d.setDate(D0.getDate()+7*i);let h='';const m=d.getMonth();
-if(i==0||i==21){h+=`<tr class="mes sm"><td colspan="5">${i==0?'Primer semestre · desde el 8 de marzo':'Segundo semestre · desde el 2 de agosto'}</td></tr>`;mm=-1}
-if(m!=mm){mm=m;h+=`<tr class="mes"><td colspan="5">${MESL[m]} 2027</td></tr>`}
+if(i==0||i==21){h+=`<tr class="mes sm"><td colspan="4">${i==0?'Primer semestre · desde el 8 de marzo':'Segundo semestre · desde el 2 de agosto'}</td></tr>`;mm=-1}
+if(m!=mm){mm=m;h+=`<tr class="mes"><td colspan="4">${MESL[m]} 2027</td></tr>`}
 const e=new Date(d);e.setDate(d.getDate()+6);const fe=HOL.filter(x=>x[0]>=d&&x[0]<e).map(x=>'<span class="fer">'+x[1]+'</span>').join('');
-if(w[0]=='T')return h+`<tr class="rc"><td colspan="5">Semana ${i+1} · 22 al 26 de marzo · Semana de Turismo, sin clases</td></tr>`;
-if(w[0]!='c'){const x=SP[w[0]];return h+`<tr class="sp sp-${x[1]}"><td class="sem">${i+1}</td><td class="fch">${rango(d)}${fe}</td><td colspan="3">${x[0]}${w[1]?' · '+esc(w[1]):''}</td></tr>`}
-return h+`<tr class="t-${w[3]}"><td class="sem">${i+1}</td><td class="fch">${rango(d)}${fe}</td><td>${esc(w[1])}</td><td>${esc(w[2])}</td><td><span class="pill">${TL[w[3]]}</span></td></tr>`}).join('');
+if(w[0]=='T')return h+`<tr class="rc"><td colspan="4">Semana de Turismo · ${rango(d)} · sin clases</td></tr>`;
+if(SP[w[0]]){const x=SP[w[0]];return h+`<tr class="sp sp-${x[1]}"><td class="sem">${w[0]}</td><td class="fch">${rango(d)}${fe}</td><td colspan="2">${x[0]}</td></tr>`}
+return h+`<tr class="t-${w[0]}"><td class="sem">${w[1]}</td><td class="fch">${rango(d)}${fe}</td><td>${esc(w[2])}</td><td class="pp">${w[3]?'<span class="pill">PP</span>':''}</td></tr>`}).join('');
 $('uni').innerHTML=U.map(u=>`<h4>${esc(u[0])}</h4><ol>${u[1].map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`).join('');
 const nMod=P.filter(p=>p[1]).length;
 $('h-cont').textContent=`Contenidos: ${U.length} módulos teóricos y ${nMod} prácticas`;
