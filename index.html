@@ -9,7 +9,7 @@
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Montserrat:ital,wght@0,500;0,600;1,600;1,700;1,800&family=Carlito:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="clases/visor.css?v=20261219a">
+<link rel="stylesheet" href="clases/visor.css?v=20261222a">
 <style>
 /* VOICE everyday, para estudiantes: claro, ordenado, de laboratorio
    IDEA la hoja de ruta del año pegada en la puerta del laboratorio, con el viraje rosa de la fenolftaleína
@@ -354,6 +354,11 @@ button:hover{background:var(--ink);color:var(--bg)}button:focus-visible{outline:
     <li><b>Equipos</b>Encendido, estabilización, limpieza y apagado según el procedimiento de cada equipo, y registro de uso en su planilla.</li>
   </ul>
 </div></div></section>
+<section class="band" id="repaso"><div class="wrap">
+  <h2>Repaso de conceptos de QA I</h2>
+  <p class="lead">Lo que conviene tener fresco antes de las primeras prácticas: se proyecta en las semanas 1 y 2 del primer semestre.</p>
+  <div id="temas-practicos"></div>
+</div></section>
 <section class="band" id="protocolos"><div class="wrap">
   <h2>Módulos prácticos del curso</h2>
   <p class="lead">Cada módulo tendrá su propia página con el protocolo completo: objetivos, conocimientos requeridos, parte experimental, evaluación y preguntas de autocontrol. Por ahora están en preparación.</p>
@@ -444,6 +449,7 @@ button:hover{background:var(--ink);color:var(--bg)}button:focus-visible{outline:
 <footer class="band"><div class="wrap">Química Analítica II · Tecnólogo Químico, Plan 2024 · Sede LATU · Cronograma tipo 2027</div></footer>
 
 <script src="clases/teoricos.js?v=20261218a"></script>
+<script src="clases/practicos.js?v=20261222a"></script>
 <script>
 {
 /* Cronograma del práctico 2026 (planilla del docente), llevado a 2027: 40 semanas seguidas desde el 8 de marzo.
@@ -527,6 +533,7 @@ $('tprac').tBodies[0].innerHTML=P.filter(p=>p[5]!='rec').map(p=>`<tr><td class="
 $('tpt').innerHTML=P.map(p=>`<tr class="t-${p[5]}${p[1]?'':' pe'}"><td class="sw">${p[0]}</td><td class="pn2">${esc(p[1])}</td><td><b>${esc(p[2])}</b><span class="sub">${esc(p[3])}</span></td><td>${esc(p[4])}</td><td><span class="pill">${TL[p[5]]}</span></td></tr>`).join('');
 /* Tarjetas del teórico, como en QA I (datos en clases/teoricos.js) */
 const KC=['k1','k2','k3','k4','kq','kg'];
+$('temas-practicos').innerHTML=(window.PRACTICOS_QA2||[]).map(c=>`<div class="dkcard k4"><div><h3>${esc(c.t)}</h3><p>${esc(c.d||'')}</p></div><button type="button" class="dkbtn" data-clase="${c.k}">Proyectar clase</button></div>`).join('');
 $('temas-teoricos').innerHTML=(window.TEORICOS_QA2||[]).map((c,i)=>`<div class="dkcard ${KC[i%KC.length]}"><div><h3>${esc(c.l)} · ${esc(c.t)}</h3><p>${esc(c.d||'')}</p></div>${c.ok?`<button type="button" class="dkbtn" data-clase="${c.k}">Proyectar clase</button>`:'<span class="dksoon">En preparación</span>'}</div>`).join('');
 const H=document.documentElement;
 const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
@@ -604,7 +611,7 @@ nav.querySelector('.lk').addEventListener('keydown',e=>{const i=MS.indexOf(nav.q
 route();
 }
 </script>
-<script src="clases/visor.js?v=20261219a"></script>
+<script src="clases/visor.js?v=20261222a"></script>
 <script>if(/^#clase-/.test(location.hash))window.dispatchEvent(new Event('hashchange'));</script>
 <script>(function(){let n=0;const go=()=>{if(window.MathJax&&MathJax.typesetPromise)MathJax.typesetPromise([document.getElementById('evaluacion')]).catch(()=>{});else if(n++<80)setTimeout(go,250)};go()})();</script>
 </body>

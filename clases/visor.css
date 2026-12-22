@@ -166,3 +166,12 @@ body.dko{overflow:hidden}
 .dks .xp{background:rgba(255,255,255,.75);color:#141414;border-top:0;border-left:.6cqw solid var(--nv)}
 .dks .xp .rs2{font:700 1em Calibri,Carlito,sans-serif;color:var(--nv)}
 .dki{background:#f3efdf}.dki h3{font:400 2.9cqw Calibri,Carlito,sans-serif;letter-spacing:0;color:var(--nv)}.dki b{color:var(--nv)}
+/* fondo blanco en lugar del beige de la plantilla */
+.dks{background:#fff;--pg:#fff;--soft:#f3f6f7;--ln:#c9d3d6}
+.dks .call{background:#f4f8f9}
+.dks .tbl td{background:#fff}.dks .tbl tr:nth-child(even) td{background:#f3f6f7}
+.dks .tbl th,.dks .tbl td{border-color:#c9d3d6}
+.dks .sa .sb2{background:#eef5f7}
+.dks .opt{background:#fff;border-color:#c9d3d6}.dks .xp{background:#f4f8f9}
+.dks .sf,.dks .sf b,.dks .cv .num{color:#7b8790}
+.dki{background:#fff}

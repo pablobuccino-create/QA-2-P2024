@@ -2,8 +2,8 @@
    Cada clase está en clases/<clave>.js (diapositivas convertidas del PowerPoint, textos sin cambios)
    y sus preguntas de autoevaluación en clases/<clave>-auto.js. */
 (function(){
-const V='20261218a';
-const CL=window.TEORICOS_QA2||[];
+const V='20261222a';
+const CL=(window.TEORICOS_QA2||[]).concat(window.PRACTICOS_QA2||[]);
 const byK=Object.fromEntries(CL.map(c=>[c.k,c]));
 const $=id=>document.getElementById(id);
 const dk=$('dk'),sl=$('dksl'),ix=$('dki'),dks=$('dks');
